@@ -1,0 +1,1322 @@
+[
+ {
+  "key": "f_twin1",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "body": "free",
+  "kind": "free",
+  "title": "Fast <span style=\"color:#19E3D1\">identisch.</span>",
+  "hook": "Schau ganz genau hin!",
+  "cta": "Mal ehrlich: Wer hatte 4/4 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "DJ",
+    "name": "Dschibuti",
+    "twin": "KM",
+    "twinName": "Komoren",
+    "hard": false
+   },
+   {
+    "code": "NO",
+    "name": "Norwegen",
+    "twin": "IS",
+    "twinName": "Island",
+    "hard": false
+   },
+   {
+    "code": "HU",
+    "name": "Ungarn",
+    "twin": "IT",
+    "twinName": "Italien",
+    "hard": false
+   },
+   {
+    "code": "ID",
+    "name": "Indonesien",
+    "twin": "MC",
+    "twinName": "Monaco",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Fast identische Flaggen! [short pause] Schau ganz genau hin!"
+   ],
+   [
+    "ans",
+    "[excited] Dschibuti! Nicht Komoren!"
+   ],
+   [
+    "ans",
+    "[excited] Norwegen! Nicht Island!"
+   ],
+   [
+    "ans",
+    "[excited] Ungarn! Nicht Italien!"
+   ],
+   [
+    "boss",
+    "[dramatic] Die schwerste zum Schluss!"
+   ],
+   [
+    "ans",
+    "[excited] Indonesien! Nicht Monaco! [curious] Mal ehrlich: Wer hatte vier von vier – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Flaggen erraten: Indonesien oder Monaco?",
+  "desc": "Dschibuti oder Komoren? Norwegen oder Island? Diese Flaggen sehen sich zum Verwechseln ähnlich – und die letzte ist richtig gemein.",
+  "tags": [
+   "fast identische flaggen",
+   "ähnliche flaggen",
+   "flaggen verwechseln",
+   "dschibuti komoren flagge",
+   "norwegen island flagge",
+   "ungarn italien flagge",
+   "indonesien monaco flagge"
+  ],
+  "nr": 1
+ },
+ {
+  "key": "h_fang",
+  "pl": "Hauptstädte-Quiz",
+  "body": "free",
+  "kind": "free",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Fangfragen.</span>",
+  "hook": "Schaffst du 5/5?",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "US",
+    "label": "USA",
+    "name": "Washington, D.C.",
+    "trap": "Nicht New York!",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "IN",
+    "label": "Indien",
+    "name": "Neu-Delhi",
+    "trap": "Nicht Mumbai!",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "AE",
+    "label": "VAE",
+    "name": "Abu Dhabi",
+    "trap": "Nicht Dubai!",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "MM",
+    "label": "Myanmar",
+    "name": "Naypyidaw",
+    "trap": "Nicht Rangun!",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "BJ",
+    "label": "Benin",
+    "name": "Porto-Novo",
+    "trap": "Nicht Cotonou!",
+    "q": "Hauptstadt?",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Hauptstadt-Fangfragen! [short pause] Schaffst du fünf von fünf?"
+   ],
+   [
+    "ans",
+    "[excited] Washington D.C.! Nicht New York!"
+   ],
+   [
+    "ans",
+    "[excited] Neu-Delhi! Nicht Mumbai!"
+   ],
+   [
+    "ans",
+    "[excited] Abu Dhabi! Nicht Dubai!"
+   ],
+   [
+    "ans",
+    "[excited] Naypyidaw! Nicht Rangun!"
+   ],
+   [
+    "boss",
+    "[dramatic] Boss-Level!"
+   ],
+   [
+    "ans",
+    "[excited] Porto-Novo! Nicht Cotonou! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Hauptstadt-Fangfragen: Schaffst du 5/5? 🏛️",
+  "desc": "Die größte Stadt ist nicht immer die Hauptstadt – von USA bis Benin.",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt usa",
+   "hauptstadt indien",
+   "hauptstadt vae",
+   "hauptstadt myanmar",
+   "hauptstadt benin"
+  ],
+  "nr": 2
+ },
+ {
+  "key": "w_europa",
+  "pl": "Währungen der Welt",
+  "body": "free",
+  "kind": "free",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Europa-Quiz: 5/5?",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "RU",
+    "label": "Russland",
+    "name": "Rubel",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "TR",
+    "label": "Türkei",
+    "name": "Türkische Lira",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "CZ",
+    "label": "Tschechien",
+    "name": "Tschechische Krone",
+    "trap": "Kein Euro!",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "IS",
+    "label": "Island",
+    "name": "Isländische Krone",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "BG",
+    "label": "Bulgarien",
+    "name": "Euro",
+    "trap": "Seit 2026!",
+    "q": "Welche Währung?",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Welche Währung? [short pause] Europa-Quiz! Schaffst du fünf von fünf?"
+   ],
+   [
+    "ans",
+    "[excited] Rubel!"
+   ],
+   [
+    "ans",
+    "[excited] Türkische Lira!"
+   ],
+   [
+    "ans",
+    "[excited] Tschechische Krone!"
+   ],
+   [
+    "ans",
+    "[excited] Isländische Krone!"
+   ],
+   [
+    "boss",
+    "[dramatic] Boss-Level!"
+   ],
+   [
+    "ans",
+    "[excited] Euro! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Welche Währung? Europa-Quiz: Schaffst du 5/5? 💰",
+  "desc": "Von Russland bis Bulgarien – erkennst du alle fünf Währungen?",
+  "tags": [
+   "währungen der welt",
+   "währungs quiz",
+   "welche währung",
+   "russland währung",
+   "türkei währung",
+   "tschechien währung",
+   "island währung",
+   "bulgarien währung"
+  ],
+  "nr": 3
+ },
+ {
+  "key": "f_3sek1",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "body": "free",
+  "kind": "free",
+  "title": "3-Sekunden-<span style=\"color:#19E3D1\">Challenge.</span>",
+  "hook": "Falsch = raus!",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "JP",
+    "name": "Japan",
+    "fact": "Die rote Sonne!"
+   },
+   {
+    "code": "GR",
+    "name": "Griechenland",
+    "fact": "Neun Streifen!"
+   },
+   {
+    "code": "MA",
+    "name": "Marokko",
+    "fact": "Grünes Pentagramm!"
+   },
+   {
+    "code": "CU",
+    "name": "Kuba",
+    "fact": "Stern im roten Dreieck!"
+   },
+   {
+    "code": "CI",
+    "name": "Elfenbeinküste",
+    "fact": "Orange vorne!"
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Drei-Sekunden-Challenge! [short pause] Falsch – und du bist raus!"
+   ],
+   [
+    "ans",
+    "[excited] Japan!"
+   ],
+   [
+    "ans",
+    "[excited] Griechenland!"
+   ],
+   [
+    "ans",
+    "[excited] Marokko!"
+   ],
+   [
+    "ans",
+    "[excited] Kuba!"
+   ],
+   [
+    "boss",
+    "[dramatic] Letztes Level!"
+   ],
+   [
+    "ans",
+    "[excited] Elfenbeinküste! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "yt": "3 Sekunden pro Flagge – Schaffst du alle 5? ⏱️",
+  "desc": "Fünf Flaggen, fünf Level, jeweils nur drei Sekunden – von Japan bis Elfenbeinküste.",
+  "tags": [
+   "3 sekunden challenge",
+   "flaggen challenge",
+   "welches land ist das",
+   "japan flagge",
+   "griechenland flagge",
+   "marokko flagge",
+   "kuba flagge",
+   "elfenbeinküste flagge"
+  ],
+  "nr": 4
+ },
+ {
+  "key": "h_europa",
+  "pl": "Hauptstädte-Quiz",
+  "body": "free",
+  "kind": "free",
+  "title": "Hauptstädte <span style=\"color:#19E3D1\">Europas.</span>",
+  "hook": "Schaffst du 5/5?",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "SE",
+    "label": "Schweden",
+    "name": "Stockholm",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "AT",
+    "label": "Österreich",
+    "name": "Wien",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "PL",
+    "label": "Polen",
+    "name": "Warschau",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "EE",
+    "label": "Estland",
+    "name": "Tallinn",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "LI",
+    "label": "Liechtenstein",
+    "name": "Vaduz",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Hauptstädte Europas! [short pause] Schaffst du fünf von fünf?"
+   ],
+   [
+    "ans",
+    "[excited] Stockholm!"
+   ],
+   [
+    "ans",
+    "[excited] Wien!"
+   ],
+   [
+    "ans",
+    "[excited] Warschau!"
+   ],
+   [
+    "ans",
+    "[excited] Tallinn!"
+   ],
+   [
+    "boss",
+    "[dramatic] Boss-Level!"
+   ],
+   [
+    "ans",
+    "[excited] Vaduz! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Hauptstädte Europas: Schaffst du 5/5? 🌍",
+  "desc": "Fünf Länder aus Europa, jeweils drei Sekunden – die letzte Frage ist die schwerste.",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt schweden",
+   "hauptstadt österreich",
+   "hauptstadt polen",
+   "hauptstadt estland",
+   "hauptstadt liechtenstein"
+  ],
+  "nr": 5
+ },
+ {
+  "key": "f_twin2",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "body": "free",
+  "kind": "free",
+  "title": "Fast <span style=\"color:#19E3D1\">identisch.</span>",
+  "hook": "Wette, du tippst falsch?",
+  "cta": "Mal ehrlich: Wer hatte 4/4 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "RU",
+    "name": "Russland",
+    "twin": "NL",
+    "twinName": "Niederlande",
+    "hard": false
+   },
+   {
+    "code": "IN",
+    "name": "Indien",
+    "twin": "NE",
+    "twinName": "Niger",
+    "hard": false
+   },
+   {
+    "code": "SN",
+    "name": "Senegal",
+    "twin": "ML",
+    "twinName": "Mali",
+    "hard": false
+   },
+   {
+    "code": "NL",
+    "name": "Niederlande",
+    "twin": "LU",
+    "twinName": "Luxemburg",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Fast identische Flaggen! [short pause] Wette, du tippst falsch?"
+   ],
+   [
+    "ans",
+    "[excited] Russland! Nicht Niederlande!"
+   ],
+   [
+    "ans",
+    "[excited] Indien! Nicht Niger!"
+   ],
+   [
+    "ans",
+    "[excited] Senegal! Nicht Mali!"
+   ],
+   [
+    "boss",
+    "[dramatic] Die schwerste zum Schluss!"
+   ],
+   [
+    "ans",
+    "[excited] Niederlande! Nicht Luxemburg! [curious] Mal ehrlich: Wer hatte vier von vier – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Flaggen erraten: Niederlande oder Luxemburg?",
+  "desc": "Russland oder Niederlande? Indien oder Niger? Diese Flaggen sehen sich zum Verwechseln ähnlich – und die letzte ist richtig gemein.",
+  "tags": [
+   "fast identische flaggen",
+   "ähnliche flaggen",
+   "flaggen verwechseln",
+   "russland niederlande flagge",
+   "indien niger flagge",
+   "senegal mali flagge",
+   "niederlande luxemburg flagge"
+  ],
+  "nr": 6
+ },
+ {
+  "key": "w_paket",
+  "pl": "Währungen der Welt",
+  "body": "pack",
+  "kind": "pack",
+  "title": "Länder-<span style=\"color:#19E3D1\">Paket.</span>",
+  "hook": "Errate das Land – so früh wie möglich!",
+  "cta": "Mal ehrlich: Wer hatte 9/9 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "CH",
+    "name": "Schweiz",
+    "currency": "Franken",
+    "capital": "Bern"
+   },
+   {
+    "code": "IN",
+    "name": "Indien",
+    "currency": "Rupie",
+    "capital": "Neu-Delhi"
+   },
+   {
+    "code": "MA",
+    "name": "Marokko",
+    "currency": "Dirham",
+    "capital": "Rabat"
+   }
+  ],
+  "lines": [
+   [
+    "cur",
+    "[excited] Länder-Paket! [short pause] Errate das Land – so früh wie möglich! Währung: Franken."
+   ],
+   [
+    "cap",
+    "[curious] Hauptstadt: Bern."
+   ],
+   [
+    "flag",
+    "[curious] Die Flagge!"
+   ],
+   [
+    "ans",
+    "[excited] Schweiz!"
+   ],
+   [
+    "cur",
+    "[excited] Nächstes! Währung: Rupie."
+   ],
+   [
+    "cap",
+    "[curious] Hauptstadt: Neu-Delhi."
+   ],
+   [
+    "flag",
+    "[curious] Die Flagge!"
+   ],
+   [
+    "ans",
+    "[excited] Indien!"
+   ],
+   [
+    "cur",
+    "[excited] Boss-Level! Währung: Dirham."
+   ],
+   [
+    "cap",
+    "[curious] Hauptstadt: Rabat."
+   ],
+   [
+    "flag",
+    "[curious] Die Flagge!"
+   ],
+   [
+    "ans",
+    "[excited] Marokko! [curious] Mal ehrlich: Wer hatte neun von neun – ohne zu pausieren?"
+   ]
+  ],
+  "yt": "Errate das Land: Währung, Hauptstadt, Flagge 💰🏛️🚩",
+  "desc": "Erst die Währung, dann die Hauptstadt, zum Schluss die Flagge – je früher du das Land weißt, desto mehr Punkte.",
+  "tags": [
+   "errate das land",
+   "länder quiz",
+   "währung quiz",
+   "hauptstadt quiz",
+   "schweiz währung",
+   "indien währung",
+   "marokko währung"
+  ],
+  "nr": 7
+ },
+ {
+  "key": "h_asien",
+  "pl": "Hauptstädte-Quiz",
+  "body": "free",
+  "kind": "free",
+  "title": "Hauptstädte <span style=\"color:#19E3D1\">Asiens.</span>",
+  "hook": "Schaffst du 5/5?",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "CN",
+    "label": "China",
+    "name": "Peking",
+    "trap": "Nicht Shanghai!",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "TH",
+    "label": "Thailand",
+    "name": "Bangkok",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "QA",
+    "label": "Katar",
+    "name": "Doha",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "BD",
+    "label": "Bangladesch",
+    "name": "Dhaka",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "LA",
+    "label": "Laos",
+    "name": "Vientiane",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Hauptstädte Asiens! [short pause] Schaffst du fünf von fünf?"
+   ],
+   [
+    "ans",
+    "[excited] Peking! Nicht Shanghai!"
+   ],
+   [
+    "ans",
+    "[excited] Bangkok!"
+   ],
+   [
+    "ans",
+    "[excited] Doha!"
+   ],
+   [
+    "ans",
+    "[excited] Dhaka!"
+   ],
+   [
+    "boss",
+    "[dramatic] Boss-Level!"
+   ],
+   [
+    "ans",
+    "[excited] Vientiane! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Hauptstädte Asiens: Schaffst du 5/5? 🌍",
+  "desc": "Fünf Länder aus Asien, jeweils drei Sekunden – die letzte Frage ist die schwerste.",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt china",
+   "hauptstadt thailand",
+   "hauptstadt katar",
+   "hauptstadt bangladesch",
+   "hauptstadt laos"
+  ],
+  "nr": 8
+ },
+ {
+  "key": "f_3sek2",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "body": "free",
+  "kind": "free",
+  "title": "3-Sekunden-<span style=\"color:#19E3D1\">Challenge.</span>",
+  "hook": "3 Sekunden pro Flagge!",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "ES",
+    "name": "Spanien",
+    "fact": "Mit Wappen auf Gelb!"
+   },
+   {
+    "code": "PL",
+    "name": "Polen",
+    "fact": "Weiß oben, Rot unten!"
+   },
+   {
+    "code": "EG",
+    "name": "Ägypten",
+    "fact": "Mit dem Adler!"
+   },
+   {
+    "code": "QA",
+    "name": "Katar",
+    "fact": "Neun Zacken!"
+   },
+   {
+    "code": "BS",
+    "name": "Bahamas",
+    "fact": "Schwarzes Dreieck!"
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Drei-Sekunden-Challenge! [short pause] Nur drei Sekunden pro Flagge!"
+   ],
+   [
+    "ans",
+    "[excited] Spanien!"
+   ],
+   [
+    "ans",
+    "[excited] Polen!"
+   ],
+   [
+    "ans",
+    "[excited] Ägypten!"
+   ],
+   [
+    "ans",
+    "[excited] Katar!"
+   ],
+   [
+    "boss",
+    "[dramatic] Letztes Level!"
+   ],
+   [
+    "ans",
+    "[excited] Bahamas! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "yt": "3 Sekunden pro Flagge – Schaffst du alle 5? ⏱️",
+  "desc": "Fünf Flaggen, fünf Level, jeweils nur drei Sekunden – von Spanien bis Bahamas.",
+  "tags": [
+   "3 sekunden challenge",
+   "flaggen challenge",
+   "welches land ist das",
+   "spanien flagge",
+   "polen flagge",
+   "ägypten flagge",
+   "katar flagge",
+   "bahamas flagge"
+  ],
+  "nr": 9
+ },
+ {
+  "key": "w_asien",
+  "pl": "Währungen der Welt",
+  "body": "free",
+  "kind": "free",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Asien-Quiz: 5/5?",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "JP",
+    "label": "Japan",
+    "name": "Yen",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "ID",
+    "label": "Indonesien",
+    "name": "Rupiah",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "AE",
+    "label": "VAE",
+    "name": "Dirham",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "KW",
+    "label": "Kuwait",
+    "name": "Kuwait-Dinar",
+    "trap": "Eine der wertvollsten Währungen!",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "MM",
+    "label": "Myanmar",
+    "name": "Kyat",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Welche Währung? [short pause] Asien-Quiz! Schaffst du fünf von fünf?"
+   ],
+   [
+    "ans",
+    "[excited] Yen!"
+   ],
+   [
+    "ans",
+    "[excited] Rupiah!"
+   ],
+   [
+    "ans",
+    "[excited] Dirham!"
+   ],
+   [
+    "ans",
+    "[excited] Kuwait-Dinar!"
+   ],
+   [
+    "boss",
+    "[dramatic] Boss-Level!"
+   ],
+   [
+    "ans",
+    "[excited] Kyat! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Welche Währung? Asien-Quiz: Schaffst du 5/5? 💰",
+  "desc": "Von Japan bis Myanmar – erkennst du alle fünf Währungen?",
+  "tags": [
+   "währungen der welt",
+   "währungs quiz",
+   "welche währung",
+   "japan währung",
+   "indonesien währung",
+   "vae währung",
+   "kuwait währung",
+   "myanmar währung"
+  ],
+  "nr": 10
+ },
+ {
+  "key": "h_afrika",
+  "pl": "Hauptstädte-Quiz",
+  "body": "free",
+  "kind": "free",
+  "title": "Hauptstädte <span style=\"color:#19E3D1\">Afrikas.</span>",
+  "hook": "Schaffst du 5/5?",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "EG",
+    "label": "Ägypten",
+    "name": "Kairo",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "DJ",
+    "label": "Dschibuti",
+    "name": "Dschibuti",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "NE",
+    "label": "Niger",
+    "name": "Niamey",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "GN",
+    "label": "Guinea",
+    "name": "Conakry",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "MU",
+    "label": "Mauritius",
+    "name": "Port Louis",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Hauptstädte Afrikas! [short pause] Schaffst du fünf von fünf?"
+   ],
+   [
+    "ans",
+    "[excited] Kairo!"
+   ],
+   [
+    "ans",
+    "[excited] Dschibuti!"
+   ],
+   [
+    "ans",
+    "[excited] Niamey!"
+   ],
+   [
+    "ans",
+    "[excited] Conakry!"
+   ],
+   [
+    "boss",
+    "[dramatic] Boss-Level!"
+   ],
+   [
+    "ans",
+    "[excited] Port Louis! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Hauptstädte Afrikas: Schaffst du 5/5? 🌍",
+  "desc": "Fünf Länder aus Afrika, jeweils drei Sekunden – die letzte Frage ist die schwerste.",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt ägypten",
+   "hauptstadt dschibuti",
+   "hauptstadt niger",
+   "hauptstadt guinea",
+   "hauptstadt mauritius"
+  ],
+  "nr": 11
+ },
+ {
+  "key": "f_twin3",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "body": "free",
+  "kind": "free",
+  "title": "Fast <span style=\"color:#19E3D1\">identisch.</span>",
+  "hook": "Nur Profis sehen den Unterschied!",
+  "cta": "Mal ehrlich: Wer hatte 4/4 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "LT",
+    "name": "Litauen",
+    "twin": "BO",
+    "twinName": "Bolivien",
+    "hard": false
+   },
+   {
+    "code": "AU",
+    "name": "Australien",
+    "twin": "NZ",
+    "twinName": "Neuseeland",
+    "hard": false
+   },
+   {
+    "code": "FJ",
+    "name": "Fidschi",
+    "twin": "TV",
+    "twinName": "Tuvalu",
+    "hard": false
+   },
+   {
+    "code": "NR",
+    "name": "Nauru",
+    "twin": "MH",
+    "twinName": "Marshallinseln",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Fast identische Flaggen! [short pause] Nur Profis sehen den Unterschied!"
+   ],
+   [
+    "ans",
+    "[excited] Litauen! Nicht Bolivien!"
+   ],
+   [
+    "ans",
+    "[excited] Australien! Nicht Neuseeland!"
+   ],
+   [
+    "ans",
+    "[excited] Fidschi! Nicht Tuvalu!"
+   ],
+   [
+    "boss",
+    "[dramatic] Die schwerste zum Schluss!"
+   ],
+   [
+    "ans",
+    "[excited] Nauru! Nicht Marshallinseln! [curious] Mal ehrlich: Wer hatte vier von vier – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Flaggen erraten: Nauru oder Marshallinseln?",
+  "desc": "Litauen oder Bolivien? Australien oder Neuseeland? Diese Flaggen sehen sich zum Verwechseln ähnlich – und die letzte ist richtig gemein.",
+  "tags": [
+   "fast identische flaggen",
+   "ähnliche flaggen",
+   "flaggen verwechseln",
+   "litauen bolivien flagge",
+   "australien neuseeland flagge",
+   "fidschi tuvalu flagge",
+   "nauru marshallinseln flagge"
+  ],
+  "nr": 12
+ },
+ {
+  "key": "w_amerika",
+  "pl": "Währungen der Welt",
+  "body": "free",
+  "kind": "free",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Amerika-Quiz: 5/5?",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "CA",
+    "label": "Kanada",
+    "name": "Kanadischer Dollar",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "CO",
+    "label": "Kolumbien",
+    "name": "Kolumbianischer Peso",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "CU",
+    "label": "Kuba",
+    "name": "Kubanischer Peso",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "PE",
+    "label": "Peru",
+    "name": "Sol",
+    "trap": "",
+    "q": "Welche Währung?",
+    "hard": false
+   },
+   {
+    "code": "EC",
+    "label": "Ecuador",
+    "name": "US-Dollar",
+    "trap": "Keine eigene Währung!",
+    "q": "Welche Währung?",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Welche Währung? [short pause] Amerika-Quiz! Schaffst du fünf von fünf?"
+   ],
+   [
+    "ans",
+    "[excited] Kanadischer Dollar!"
+   ],
+   [
+    "ans",
+    "[excited] Kolumbianischer Peso!"
+   ],
+   [
+    "ans",
+    "[excited] Kubanischer Peso!"
+   ],
+   [
+    "ans",
+    "[excited] Sol!"
+   ],
+   [
+    "boss",
+    "[dramatic] Boss-Level!"
+   ],
+   [
+    "ans",
+    "[excited] US-Dollar! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Welche Währung? Amerika-Quiz: Schaffst du 5/5? 💰",
+  "desc": "Von Kanada bis Ecuador – erkennst du alle fünf Währungen?",
+  "tags": [
+   "währungen der welt",
+   "währungs quiz",
+   "welche währung",
+   "kanada währung",
+   "kolumbien währung",
+   "kuba währung",
+   "peru währung",
+   "ecuador währung"
+  ],
+  "nr": 13
+ },
+ {
+  "key": "h_amerika",
+  "pl": "Hauptstädte-Quiz",
+  "body": "free",
+  "kind": "free",
+  "title": "Hauptstädte <span style=\"color:#19E3D1\">Amerikas.</span>",
+  "hook": "Schaffst du 5/5?",
+  "cta": "Mal ehrlich: Wer hatte 5/5 ohne Pause? 👇",
+  "rounds": [
+   {
+    "code": "MX",
+    "label": "Mexiko",
+    "name": "Mexiko-Stadt",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "CA",
+    "label": "Kanada",
+    "name": "Ottawa",
+    "trap": "Nicht Toronto!",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "JM",
+    "label": "Jamaika",
+    "name": "Kingston",
+    "trap": "",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "EC",
+    "label": "Ecuador",
+    "name": "Quito",
+    "trap": "Nicht Guayaquil!",
+    "q": "Hauptstadt?",
+    "hard": false
+   },
+   {
+    "code": "BO",
+    "label": "Bolivien",
+    "name": "Sucre",
+    "trap": "La Paz ist nur Regierungssitz!",
+    "q": "Hauptstadt?",
+    "hard": true
+   }
+  ],
+  "lines": [
+   [
+    "hook",
+    "[excited] Hauptstädte Amerikas! [short pause] Schaffst du fünf von fünf?"
+   ],
+   [
+    "ans",
+    "[excited] Mexiko-Stadt!"
+   ],
+   [
+    "ans",
+    "[excited] Ottawa! Nicht Toronto!"
+   ],
+   [
+    "ans",
+    "[excited] Kingston!"
+   ],
+   [
+    "ans",
+    "[excited] Quito! Nicht Guayaquil!"
+   ],
+   [
+    "boss",
+    "[dramatic] Boss-Level!"
+   ],
+   [
+    "ans",
+    "[excited] Sucre! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?"
+   ]
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "yt": "Hauptstädte Amerikas: Schaffst du 5/5? 🌍",
+  "desc": "Fünf Länder aus Amerika, jeweils drei Sekunden – die letzte Frage ist die schwerste.",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt mexiko",
+   "hauptstadt kanada",
+   "hauptstadt jamaika",
+   "hauptstadt ecuador",
+   "hauptstadt bolivien"
+  ],
+  "nr": 14
+ }
+]

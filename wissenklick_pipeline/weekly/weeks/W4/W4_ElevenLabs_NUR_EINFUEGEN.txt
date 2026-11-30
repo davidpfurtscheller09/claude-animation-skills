@@ -1,0 +1,113 @@
+[excited] Fast identische Flaggen! [short pause] Schau ganz genau hin!
+[excited] Dschibuti! Nicht Komoren!
+[excited] Norwegen! Nicht Island!
+[excited] Ungarn! Nicht Italien!
+[dramatic] Die schwerste zum Schluss!
+[excited] Indonesien! Nicht Monaco! [curious] Mal ehrlich: Wer hatte vier von vier – ohne zu pausieren?
+
+[excited] Hauptstadt-Fangfragen! [short pause] Schaffst du fünf von fünf?
+[excited] Washington D.C.! Nicht New York!
+[excited] Neu-Delhi! Nicht Mumbai!
+[excited] Abu Dhabi! Nicht Dubai!
+[excited] Naypyidaw! Nicht Rangun!
+[dramatic] Boss-Level!
+[excited] Porto-Novo! Nicht Cotonou! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Welche Währung? [short pause] Europa-Quiz! Schaffst du fünf von fünf?
+[excited] Rubel!
+[excited] Türkische Lira!
+[excited] Tschechische Krone!
+[excited] Isländische Krone!
+[dramatic] Boss-Level!
+[excited] Euro! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Drei-Sekunden-Challenge! [short pause] Falsch – und du bist raus!
+[excited] Japan!
+[excited] Griechenland!
+[excited] Marokko!
+[excited] Kuba!
+[dramatic] Letztes Level!
+[excited] Elfenbeinküste! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Hauptstädte Europas! [short pause] Schaffst du fünf von fünf?
+[excited] Stockholm!
+[excited] Wien!
+[excited] Warschau!
+[excited] Tallinn!
+[dramatic] Boss-Level!
+[excited] Vaduz! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Fast identische Flaggen! [short pause] Wette, du tippst falsch?
+[excited] Russland! Nicht Niederlande!
+[excited] Indien! Nicht Niger!
+[excited] Senegal! Nicht Mali!
+[dramatic] Die schwerste zum Schluss!
+[excited] Niederlande! Nicht Luxemburg! [curious] Mal ehrlich: Wer hatte vier von vier – ohne zu pausieren?
+
+[excited] Länder-Paket! [short pause] Errate das Land – so früh wie möglich! Währung: Franken.
+[curious] Hauptstadt: Bern.
+[curious] Die Flagge!
+[excited] Schweiz!
+[excited] Nächstes! Währung: Rupie.
+[curious] Hauptstadt: Neu-Delhi.
+[curious] Die Flagge!
+[excited] Indien!
+[excited] Boss-Level! Währung: Dirham.
+[curious] Hauptstadt: Rabat.
+[curious] Die Flagge!
+[excited] Marokko! [curious] Mal ehrlich: Wer hatte neun von neun – ohne zu pausieren?
+
+[excited] Hauptstädte Asiens! [short pause] Schaffst du fünf von fünf?
+[excited] Peking! Nicht Shanghai!
+[excited] Bangkok!
+[excited] Doha!
+[excited] Dhaka!
+[dramatic] Boss-Level!
+[excited] Vientiane! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Drei-Sekunden-Challenge! [short pause] Nur drei Sekunden pro Flagge!
+[excited] Spanien!
+[excited] Polen!
+[excited] Ägypten!
+[excited] Katar!
+[dramatic] Letztes Level!
+[excited] Bahamas! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Welche Währung? [short pause] Asien-Quiz! Schaffst du fünf von fünf?
+[excited] Yen!
+[excited] Rupiah!
+[excited] Dirham!
+[excited] Kuwait-Dinar!
+[dramatic] Boss-Level!
+[excited] Kyat! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Hauptstädte Afrikas! [short pause] Schaffst du fünf von fünf?
+[excited] Kairo!
+[excited] Dschibuti!
+[excited] Niamey!
+[excited] Conakry!
+[dramatic] Boss-Level!
+[excited] Port Louis! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Fast identische Flaggen! [short pause] Nur Profis sehen den Unterschied!
+[excited] Litauen! Nicht Bolivien!
+[excited] Australien! Nicht Neuseeland!
+[excited] Fidschi! Nicht Tuvalu!
+[dramatic] Die schwerste zum Schluss!
+[excited] Nauru! Nicht Marshallinseln! [curious] Mal ehrlich: Wer hatte vier von vier – ohne zu pausieren?
+
+[excited] Welche Währung? [short pause] Amerika-Quiz! Schaffst du fünf von fünf?
+[excited] Kanadischer Dollar!
+[excited] Kolumbianischer Peso!
+[excited] Kubanischer Peso!
+[excited] Sol!
+[dramatic] Boss-Level!
+[excited] US-Dollar! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?
+
+[excited] Hauptstädte Amerikas! [short pause] Schaffst du fünf von fünf?
+[excited] Mexiko-Stadt!
+[excited] Ottawa! Nicht Toronto!
+[excited] Kingston!
+[excited] Quito! Nicht Guayaquil!
+[dramatic] Boss-Level!
+[excited] Sucre! [curious] Mal ehrlich: Wer hatte fünf von fünf – ohne zu pausieren?

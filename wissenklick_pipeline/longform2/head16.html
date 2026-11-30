@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:800;src:url(fonts/inter-tight-latin-800-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#FFFFFF}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#FFFFFF;font-family:'Inter',sans-serif;color:#1D1D1F}
+.pre{position:absolute;left:-999px;top:0}
+#cam{position:absolute;inset:0;transform-origin:50% 50%}
+.t{position:absolute;white-space:nowrap;font-feature-settings:'tnum' 1}
+.eyebrow{font-weight:700;font-size:30px;letter-spacing:.12em;color:#6E6E73;text-transform:uppercase}
+.head{font-family:'Inter Tight',sans-serif;font-weight:800;font-size:84px;letter-spacing:-.03em;line-height:1.02}
+.num{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:-.04em;line-height:1}
+.sub{font-weight:600;font-size:38px;color:#6E6E73;letter-spacing:-.01em}
+.glass{position:absolute;border-radius:40px;background:rgba(255,255,255,.62);backdrop-filter:blur(30px) saturate(1.4);-webkit-backdrop-filter:blur(30px) saturate(1.4);
+  border:1px solid rgba(0,0,0,.08);box-shadow:inset 1px 1px 0 rgba(255,255,255,.9),0 16px 50px rgba(0,0,0,.12),0 2px 6px rgba(0,0,0,.06);overflow:hidden}
+.glass::after{content:'';position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.5) 45%,rgba(255,255,255,0) 60%);pointer-events:none}
+.cap{position:absolute;left:60px;right:60px;top:1625px;text-align:center;font-weight:700;font-size:54px;letter-spacing:-.01em;line-height:1.15;color:rgba(29,29,31,.35)}
+.cap b{color:#1D1D1F;font-weight:700}
+#grain{display:none;position:absolute;inset:0;width:1080px;height:1920px;opacity:.035;mix-blend-mode:multiply;image-rendering:pixelated}
+#blob{display:none;position:absolute;width:900px;height:900px;left:90px;top:120px;border-radius:50%;background:radial-gradient(circle,rgba(170,175,185,.22),rgba(170,175,185,0) 65%);filter:blur(20px)}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1920" data-height="1080">
+<span class="pre" style="font-family:'Inter';font-weight:600">a</span><span class="pre" style="font-family:'Inter';font-weight:700">a</span><span class="pre" style="font-family:'Inter Tight';font-weight:800">a</span>
+<div id="cam">
+  <div id="blob"></div>
+  <svg id="sv" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0">
+    <defs>
+      <radialGradient id="bunTop" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#f0a24f"/><stop offset=".55" stop-color="#c46a22"/><stop offset="1" stop-color="#6e3510"/></radialGradient>
+      <linearGradient id="bunBot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98a3e"/><stop offset="1" stop-color="#6e3510"/></linearGradient>
+      <linearGradient id="patty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3420"/><stop offset="1" stop-color="#1e110a"/></linearGradient>
+      <linearGradient id="cheese" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd25a"/><stop offset="1" stop-color="#e09a12"/></linearGradient>
+      <linearGradient id="lettuce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd16a"/><stop offset="1" stop-color="#3f7f2a"/></linearGradient>
+      <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="reflFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <mask id="reflMask"><rect x="0" y="0" width="1080" height="1920" fill="url(#reflFade)"/></mask>
+      <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="glow"><feGaussianBlur stdDeviation="40"/></filter>
+      <clipPath id="burgerClip"><use href="#burgerShape"/></clipPath>
+    </defs>
+    <ellipse id="floorGlow" cx="540" cy="892" rx="300" ry="26" fill="rgba(0,0,0,.22)" filter="url(#glow)"/>
+    <g id="burger"></g>
+    <g id="refl" transform="translate(0 1800) scale(1 -1)" mask="url(#reflMask)" filter="url(#soft)" opacity=".45"></g>
+  </svg>
+</div>
+<canvas id="grain" width="270" height="480"></canvas>
+</div>
+<script src="vendor/gsap.min.js"></script>
+<script>
+(function () {
+const SPEC = __SPEC__, END = __DURATION__, C = SPEC.cues;
+const gsap = window.gsap, tl = gsap.timeline({ paused: true });
+const NS = 'http://www.w3.org/2000/svg', root = document.getElementById('root'), cam = document.getElementById('cam');
+const AMB = '#1D1D1F', TEAL = '#8E8E93', W2 = '#1D1D1F', G2 = '#6E6E73';
+const EXPO = 'expo.out', INOUT = 'power3.inOut';
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+function S(n, a, p) { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+function T(cls, html, x, y, ex) { const d = document.createElement('div'); d.className = 't ' + cls; d.innerHTML = html; Object.assign(d.style, { left: x + 'px', top: y + 'px' }, ex || {}); cam.appendChild(d); gsap.set(d, { autoAlpha: 0 }); return d; }
+function center(cls, html, y, ex) { return T(cls, html, 0, y, Object.assign({ width: '1920px', textAlign: 'center' }, ex || {})); }
+// Apple-style reveal: fade + rise + blur → sharp; exit faster with a slight blur
+function inn(el, t, d) { tl.fromTo(el, { autoAlpha: 0, y: 32, filter: 'blur(12px)', scale: 1.04 }, { autoAlpha: 1, y: 0, filter: 'blur(0px)', scale: 1, duration: d || .6, ease: EXPO }, t); }
+function out(els, t) { tl.to([].concat(els), { autoAlpha: 0, filter: 'blur(8px)', duration: .3, ease: 'power2.in' }, t); }
+function count(el, from, to, t, d, f) { const o = { v: from }; el.textContent = f(from); tl.to(o, { v: to, duration: d || 1.0, ease: 'expo.out', onUpdate: () => el.textContent = f(o.v) }, t); }
+const usd = (v, dec) => v.toLocaleString('de-DE', { minimumFractionDigits: dec == null ? 2 : dec, maximumFractionDigits: dec == null ? 2 : dec }) + ' $';
+

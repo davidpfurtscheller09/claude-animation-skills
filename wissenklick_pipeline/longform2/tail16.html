@@ -1,0 +1,6 @@
+tl.set({}, {}, SPEC.full || END);
+let MAIN = tl;
+if (SPEC.offset != null) { MAIN = gsap.timeline({ paused: true }); MAIN.add(tl.tweenFromTo(SPEC.offset, SPEC.offset + END, { ease: 'none' })); }
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = MAIN;
+})();
+</script></body></html>
