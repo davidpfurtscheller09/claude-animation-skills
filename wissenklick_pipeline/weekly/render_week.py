@@ -40,12 +40,12 @@ D = lambda r: len(clip(r)) / SR + .05
 def free(s, sp_):
     roles = [r for r, _ in s['lines']]; hook = sp_[0]; ans = [sp_[i] for i, r in enumerate(roles) if r == 'ans']; boss = sp_[roles.index('boss')] if 'boss' in roles else None; think = s['think']
     out = [(.05, clip(hook))]; he = .05 + D(hook); C = {'n0': 0.0, 'hook_out': round(he + .1, 2)}
-    C['p0'] = round(max(3.0, he + 1.0), 2); C['c0'] = round(C['p0'] - think[0], 2)
-    out.append((C['p0'] + .05, clip(ans[0]))); t = C['p0'] + max(D(ans[0]) + .15, 1.9)
+    C['p0'] = round(max(3.0, he + .8), 2); C['c0'] = round(C['p0'] - think[0], 2)
+    out.append((C['p0'] + .05, clip(ans[0]))); t = C['p0'] + max(D(ans[0]) + .1, 1.5)
     for i in range(1, len(ans)):
         C[f'n{i}'] = round(t, 2); st = t + .25
-        if i == len(ans) - 1 and boss: out.append((t + .1, clip(boss))); st = t + .1 + D(boss)
-        C[f'c{i}'] = round(st, 2); C[f'p{i}'] = round(st + think[i], 2); out.append((C[f'p{i}'] + .05, clip(ans[i]))); t = C[f'p{i}'] + max(D(ans[i]) + .15, 1.9 if i < len(ans) - 1 else 0)
+        if i == len(ans) - 1 and boss: out.append((t + .1, clip(boss))); st = t + .1 + D(boss) * .5
+        C[f'c{i}'] = round(st, 2); C[f'p{i}'] = round(st + think[i], 2); out.append((C[f'p{i}'] + .05, clip(ans[i]))); t = C[f'p{i}'] + max(D(ans[i]) + .1, 1.5 if i < len(ans) - 1 else 0)
     return out, C, round(t + .05 + .6, 2)
 def pack(s, sp_):
     out = []; C = {}; t = 0.0
