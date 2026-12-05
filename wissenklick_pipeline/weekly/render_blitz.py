@@ -51,6 +51,12 @@ if '--hooks' in sys.argv:
         k = b2[i, j]; a_, z_ = j - k, j - 1; j -= k
         HK[hl[i - 1]] = np.concatenate([HX[int(max(0, HA[q][0] - .03) * SR):int((HA[q][1] + .06) * SR)] for q in range(a_, z_ + 1)])
         print('  Hook:', hl[i - 1][:50], '⇐', ' | '.join(HA[q][2] for q in range(a_, z_ + 1)))
+def first_phrase(x):  # nur das Lösungswort: an der ersten deutlichen Pause nach 0,4 s abschneiden
+    w = int(.02 * SR); r = np.array([np.sqrt(np.mean(x[k:k + w] ** 2)) for k in range(0, len(x) - w, w)]); thr = .06 * r.max(); run = 0
+    for k in range(int(.4 / .02), len(r)):
+        run = run + 1 if r[k] < thr else 0
+        if run >= 2: e = (k - run + 2) * w; return x[:e] * np.minimum(1, np.linspace(8, 0, e) ** 1)[:e].clip(0, 1) if False else np.concatenate([x[:e - 480], x[e - 480:e] * np.linspace(1, 0, 480)])
+    return x
 def clip(r):
     a, b = r; return np.concatenate([X[int(max(0, A[j][0] - .03) * SR):int((A[j][1] + .06) * SR)] for j in range(a, b + 1)])
 logo = 'data:image/jpeg;base64,' + base64.b64encode(Path('/home/user/wissenklick/assets/logo_sq.jpg').read_bytes()).decode()
@@ -67,12 +73,13 @@ for si, s in enumerate(SH):
     for i in range(NR):
         C[f'n{i}'] = round(t, 2); C[f'c{i}'] = round(t + (0 if i == 0 else s.get('gap', .35)), 2); C[f'p{i}'] = round(C[f'c{i}'] + s['think'][i], 2)
         rv = s['rv'][i] if 'rv' in s else (1.2 if i < NR - 1 else 1.3)
-        if sp_: x = clip(sp_[AI[i]]); out.append((C[f'p{i}'] + .05, x)); rv = max(rv, min(1.8, len(x) / SR + .1))
+        if sp_: x = clip((sp_[AI[i]][0], sp_[AI[i]][0])) if s.get('voice_min') else clip(sp_[AI[i]]); x = first_phrase(x) if s.get('voice_min') and ',' in A[sp_[AI[i]][0]][2] else x; out.append((C[f'p{i}'] + .05, x)); rv = max(rv, min(1.8, len(x) / SR + .1))
         t = C[f'p{i}'] + rv
     # extra lines (stinging comments): hook at 0, tn<i> at round start, tm<i> mid-countdown – never extend the video
     if sp_:
         for lj, (role, _) in enumerate(s['lines']):
             if role == 'hook': out.append((.05, HK[s['hook2']] if s.get('hook2') in HK else clip(sp_[lj])))
+            elif s.get('voice_min'): continue
             elif role[:2] == 'tn': i = int(role[2:]); out.append((C[f'n{i}'] + .12, clip(sp_[lj])))
             elif role[:2] == 'tm': i = int(role[2:]); out.append((C[f'c{i}'] + s['think'][i] * .45, clip(sp_[lj])))
         out.sort(key=lambda o: o[0])

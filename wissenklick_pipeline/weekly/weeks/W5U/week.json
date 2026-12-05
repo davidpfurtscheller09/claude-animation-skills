@@ -105,7 +105,8 @@
   "topic": "Flaggen-Quiz",
   "hook2": "[excited] Flaggen-Quiz! Nur ein Prozent schafft alle drei!",
   "cover": 0.1,
-  "cover_icon": "🚩"
+  "cover_icon": "🚩",
+  "voice_min": true
  },
  {
   "key": "t2_waehrung_abcd",
@@ -213,7 +214,8 @@
   "topic": "Währungs-Quiz",
   "hook2": "[excited] Währungs-Quiz! Nur ein Prozent schafft alle drei!",
   "cover": 0.1,
-  "cover_icon": "💰"
+  "cover_icon": "💰",
+  "voice_min": true
  },
  {
   "key": "t3_hauptstadt_abcd",
@@ -321,7 +323,8 @@
   "topic": "Hauptstadt-Quiz",
   "hook2": "[excited] Hauptstadt-Quiz! Nur ein Prozent schafft alle drei!",
   "cover": 0.1,
-  "cover_icon": "🏛️"
+  "cover_icon": "🏛️",
+  "voice_min": true
  },
  {
   "key": "t4_kombi_abcd",
@@ -429,6 +432,7 @@
   "topic": "Länder-Mix-Quiz",
   "hook2": "[excited] Länder-Mix-Quiz! Nur ein Prozent schafft alle drei!",
   "cover": 0.1,
-  "cover_icon": "🚩🏛️💰"
+  "cover_icon": "🚩🏛️💰",
+  "voice_min": true
  }
 ]

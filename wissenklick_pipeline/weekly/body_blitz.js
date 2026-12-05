@@ -65,7 +65,7 @@ R.forEach((r, i) => { const t0 = C['n' + i], cd = C['c' + i], tp = C['p' + i], l
   tl.to(card, { borderColor: TQ, boxShadow: `0 0 0 10px ${TQ}, 0 30px 80px rgba(0,0,0,.4)`, duration: .15 }, tp);
   tl.fromTo(card, { scale: 1 }, { scale: 1.04, duration: .13, yoyo: true, repeat: 1, immediateRender: false }, tp);
   tl.fromTo(cam, { x: 0 }, { x: 6, duration: .04, yoyo: true, repeat: 3, ease: 'none', immediateRender: false }, tp + .02); tl.set(cam, { x: 0 }, tp + .2);
-  if (r.note) { const nb = box({ left: '0', top: Y.note + 'px', width: '1080px', textAlign: 'center' });
+  if (r.note && !OPT) { const nb = box({ left: '0', top: Y.note + 'px', width: '1080px', textAlign: 'center' });
     nb.innerHTML = `<span style="display:inline-flex;align-items:center;gap:18px;padding:12px 30px;border-radius:26px;background:rgba(255,69,58,.14);border:2px solid rgba(255,69,58,.55);font-family:'Inter Tight';font-weight:800;font-size:40px;color:#fff">${r.twin ? '<svg class="tw" width="96" height="64"></svg>' : ''}<span style="color:#FF8A80">✗</span>${r.note}</span>`;
     if (r.twin) flagW(nb.querySelector('.tw'), r.twin, 0, 0, 96);
     tl.fromTo(nb, { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .22, ease: 'back.out(2)', immediateRender: false }, tp + .1); tl.to(nb, { autoAlpha: 0, duration: .12 }, tE); }
