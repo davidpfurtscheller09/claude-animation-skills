@@ -1,0 +1,390 @@
+[
+ {
+  "key": "b5_m1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Wie weit kommst du? 👀",
+  "cta": "Wie viele von 5? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "QA",
+    "label": "Katar",
+    "name": "Katar-Riyal",
+    "note": "",
+    "say": "Katar-Riyal",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "DK",
+    "name": "Dänemark",
+    "note": "",
+    "twin": null,
+    "say": "Dänemark",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "BS",
+    "label": "Bahamas",
+    "name": "Nassau",
+    "note": "",
+    "say": "Nassau",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cur",
+    "code": "BO",
+    "label": "Bolivien",
+    "name": "Boliviano",
+    "note": "",
+    "say": "Boliviano",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "PW",
+    "name": "Palau",
+    "note": "Nicht Bangladesch!",
+    "twin": "BD",
+    "say": "Palau",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Katar-Riyal!"
+   ],
+   [
+    "ans",
+    "[excited] Dänemark!"
+   ],
+   [
+    "ans",
+    "[excited] Nassau!"
+   ],
+   [
+    "ans",
+    "[excited] Boliviano!"
+   ],
+   [
+    "ans",
+    "[excited] Palau!"
+   ]
+  ],
+  "yt": "Schaffst du alle 5 Länder-Fragen? 🧠",
+  "pin": "Bei welcher Runde bist du rausgeflogen? 👇",
+  "desc": "5 Runden, kaum Zeit: Katar → Katar-Riyal · Dänemark – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "währung katar",
+   "dänemark flagge",
+   "hauptstadt bahamas",
+   "währung bolivien",
+   "palau flagge"
+  ],
+  "nr": 1
+ },
+ {
+  "key": "b8_m1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Bis Runde 8 schaffst du es nie 😈",
+  "cta": "Wie viele von 8? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "AU",
+    "name": "Australien",
+    "note": "Nicht Neuseeland!",
+    "twin": "NZ",
+    "say": "Australien",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "NO",
+    "label": "Norwegen",
+    "name": "Oslo",
+    "note": "",
+    "say": "Oslo",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "EG",
+    "label": "Ägypten",
+    "name": "Ägyptisches Pfund",
+    "note": "",
+    "say": "Ägyptisches Pfund",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "AE",
+    "name": "VAE",
+    "note": "Nicht Kuwait!",
+    "twin": "KW",
+    "say": "VAE",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cap",
+    "code": "FJ",
+    "label": "Fidschi",
+    "name": "Suva",
+    "note": "",
+    "say": "Suva",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cur",
+    "code": "LI",
+    "label": "Liechtenstein",
+    "name": "Schweizer Franken",
+    "note": "Kein eigenes Geld!",
+    "say": "Schweizer Franken",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "DJ",
+    "name": "Dschibuti",
+    "note": "Nicht Komoren!",
+    "twin": "KM",
+    "say": "Dschibuti",
+    "lvl": "EXTREM"
+   },
+   {
+    "cat": "cap",
+    "code": "KM",
+    "label": "Komoren",
+    "name": "Moroni",
+    "note": "",
+    "say": "Moroni",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Australien!"
+   ],
+   [
+    "ans",
+    "[excited] Oslo!"
+   ],
+   [
+    "ans",
+    "[excited] Ägyptisches Pfund!"
+   ],
+   [
+    "ans",
+    "[excited] VAE!"
+   ],
+   [
+    "ans",
+    "[excited] Suva!"
+   ],
+   [
+    "ans",
+    "[excited] Schweizer Franken!"
+   ],
+   [
+    "ans",
+    "[excited] Dschibuti!"
+   ],
+   [
+    "ans",
+    "[excited] Moroni!"
+   ]
+  ],
+  "yt": "Schaffst du alle 8 Länder-Fragen? 🧠",
+  "pin": "Wer hatte alle? Ehrlich bleiben 😄",
+  "desc": "8 Runden, kaum Zeit: Australien · Norwegen → Oslo – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "australien flagge",
+   "hauptstadt norwegen",
+   "währung ägypten",
+   "vae flagge",
+   "hauptstadt fidschi",
+   "währung liechtenstein"
+  ],
+  "nr": 2
+ },
+ {
+  "key": "b8_f1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Alle 8 ohne Pause? ⏱️",
+  "cta": "Wie viele von 8? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "TH",
+    "name": "Thailand",
+    "note": "",
+    "twin": null,
+    "say": "Thailand",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "FR",
+    "name": "Frankreich",
+    "note": "",
+    "twin": null,
+    "say": "Frankreich",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "CO",
+    "name": "Kolumbien",
+    "note": "Nicht Venezuela!",
+    "twin": "VE",
+    "say": "Kolumbien",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "JM",
+    "name": "Jamaika",
+    "note": "",
+    "twin": null,
+    "say": "Jamaika",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "LA",
+    "name": "Laos",
+    "note": "",
+    "twin": null,
+    "say": "Laos",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "NE",
+    "name": "Niger",
+    "note": "Nicht Indien!",
+    "twin": "IN",
+    "say": "Niger",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "SV",
+    "name": "El Salvador",
+    "note": "",
+    "twin": null,
+    "say": "El Salvador",
+    "lvl": "EXTREM"
+   },
+   {
+    "cat": "flag",
+    "code": "MH",
+    "name": "Marshallinseln",
+    "note": "Nicht Nauru!",
+    "twin": "NR",
+    "say": "Marshallinseln",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Thailand!"
+   ],
+   [
+    "ans",
+    "[excited] Frankreich!"
+   ],
+   [
+    "ans",
+    "[excited] Kolumbien!"
+   ],
+   [
+    "ans",
+    "[excited] Jamaika!"
+   ],
+   [
+    "ans",
+    "[excited] Laos!"
+   ],
+   [
+    "ans",
+    "[excited] Niger!"
+   ],
+   [
+    "ans",
+    "[excited] El Salvador!"
+   ],
+   [
+    "ans",
+    "[excited] Marshallinseln!"
+   ]
+  ],
+  "yt": "Schaffst du alle 8 Flaggen? 🌍",
+  "pin": "Letzte Runde: Gewusst oder geraten? 🤔",
+  "desc": "8 Runden, kaum Zeit: Thailand · Frankreich – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "thailand flagge",
+   "frankreich flagge",
+   "kolumbien flagge",
+   "jamaika flagge",
+   "laos flagge",
+   "niger flagge"
+  ],
+  "nr": 3
+ }
+]

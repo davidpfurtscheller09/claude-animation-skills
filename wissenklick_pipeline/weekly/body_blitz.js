@@ -1,6 +1,6 @@
 // ================= WissenKlick Blitz-3 (9:16): 3 Runden Mittel → Leicht → Extrem, Timer ab Frame 0, harter Schnitt nach der letzten Lösung =================
 const DEFS = document.querySelector('defs'), TQ = '#19E3D1', NV = '#0A1433', R = SPEC.rounds, N = R.length;
-const LCOL = ['#19E3D1', '#34C759', '#FF453A'];
+const LVC = { MITTEL: '#19E3D1', LEICHT: '#34C759', SCHWER: '#FF9F0A', EXTREM: '#FF453A' }, LCOL = R.map(r => LVC[r.lvl]), BIG = N > 3;
 const CATL = { flag: ['🚩', 'FLAGGE', 'Welches Land?'], cap: ['🏛️', 'HAUPTSTADT', 'Hauptstadt?'], cur: ['💰', 'WÄHRUNG', 'Welche Währung?'] };
 ['burger', 'refl', 'floorGlow'].forEach(id => { const e = document.getElementById(id); if (e) e.remove(); });
 const box = (st) => { const d = document.createElement('div'); Object.assign(d.style, { position: 'absolute' }, st); cam.appendChild(d); gsap.set(d, { autoAlpha: 0 }); return d; };
@@ -10,15 +10,24 @@ const hook = T('head', '', 0, 48, { width: '1080px', textAlign: 'center', fontSi
 hook.innerHTML = `<span style="display:inline-block;background:#FF453A;padding:10px 28px;border-radius:22px">${SPEC.hook}</span>`; gsap.set(hook, { autoAlpha: 1 });
 tl.fromTo(hook, { scale: 1 }, { scale: 1.07, duration: .18, yoyo: true, repeat: 3, ease: 'sine.inOut', transformOrigin: '50% 50%' }, 0);
 // level ladder with labels
-const lad = R.map((r, i) => { const b = box({ left: (90 + i * 306) + 'px', top: '150px', width: '290px', height: '64px', borderRadius: '32px', boxSizing: 'border-box', border: '3px solid rgba(255,255,255,.18)', background: 'rgba(255,255,255,.05)',
-  fontFamily: 'Inter Tight', fontWeight: 800, fontSize: '28px', letterSpacing: '.08em', lineHeight: '58px', textAlign: 'center', color: 'rgba(255,255,255,.45)' }); b.textContent = `${i + 1} · ${r.lvl}`; gsap.set(b, { autoAlpha: 1 }); return b; });
+const lad = R.map((r, i) => { const w = BIG ? Math.floor(900 / N) - 12 : 290, h = BIG ? 22 : 64;
+  const b = box({ left: (BIG ? 90 + i * (w + 12) + 6 : 90 + i * 306) + 'px', top: (BIG ? 160 : 150) + 'px', width: w + 'px', height: h + 'px', borderRadius: (h / 2) + 'px', boxSizing: 'border-box', border: '3px solid rgba(255,255,255,.18)', background: 'rgba(255,255,255,.05)',
+  fontFamily: 'Inter Tight', fontWeight: 800, fontSize: '28px', letterSpacing: '.08em', lineHeight: '58px', textAlign: 'center', color: 'rgba(255,255,255,.45)' }); if (!BIG) b.textContent = `${i + 1} · ${r.lvl}`; gsap.set(b, { autoAlpha: 1 }); return b; });
+const rlab = BIG ? T('eyebrow', '', 0, 198, { width: '1080px', textAlign: 'center', fontSize: '28px', letterSpacing: '.12em' }) : null; if (rlab) gsap.set(rlab, { autoAlpha: 1 });
 const bug = T('eyebrow', 'Wissen<span style="color:' + TQ + '">Klick</span>', 0, 1640, { width: '1080px', textAlign: 'center', fontSize: '26px', letterSpacing: '.08em', color: '#fff' }); gsap.set(bug, { autoAlpha: .85 });
 const setLad = (i, t) => { const on = { background: LCOL[i], borderColor: LCOL[i], color: NV };
   if (t === 0) gsap.set(lad[i], on); else { tl.to(lad[i], Object.assign({ duration: .2 }, on), t); tl.fromTo(lad[i], { scale: 1.25 }, { scale: 1, duration: .35, ease: 'back.out(2.5)', immediateRender: false }, t); }
-  if (i) tl.to(lad[i - 1], { background: 'rgba(25,227,209,.18)', borderColor: 'rgba(25,227,209,.5)', color: '#fff', duration: .2 }, t); };
+  if (i) tl.to(lad[i - 1], { background: 'rgba(25,227,209,.18)', borderColor: 'rgba(25,227,209,.5)', color: '#fff', duration: .2 }, t);
+  if (rlab) { const f = () => { rlab.innerHTML = `RUNDE ${i + 1}/${N} · <span style="color:${LCOL[i]}">${R[i].lvl}</span>`; }; if (t === 0) f(); else tl.call(f, null, t + .01); } };
+// mid-video re-hooks (only longer shorts): first SCHWER round + last round
+if (BIG) { const iS = R.findIndex(r => r.lvl === 'SCHWER'), hs = hook.innerHTML;
+  const swap = (i, txt, bg) => { const t = C['n' + i]; tl.call(() => { hook.innerHTML = `<span style="display:inline-block;background:${bg};padding:10px 28px;border-radius:22px">${txt}</span>`; }, null, t);
+    tl.fromTo(hook, { scale: 1.35 }, { scale: 1, duration: .4, ease: 'back.out(2.5)', immediateRender: false, transformOrigin: '50% 50%' }, t); };
+  if (iS > 0) swap(iS, 'Ab jetzt wird’s schwer 😈', '#FF9F0A');
+  swap(N - 1, 'LETZTE RUNDE 🔥', '#FF453A'); }
 R.forEach((r, i) => { const t0 = C['n' + i], cd = C['c' + i], tp = C['p' + i], last = i === N - 1, tE = last ? END + 1 : C['n' + (i + 1)] - .15, col = LCOL[i], f0 = i === 0, cl = CATL[r.cat];
   setLad(i, t0);
-  const chip = T('eyebrow', `${cl[0]}&nbsp; ${cl[1]}`, 0, 250, { width: '1080px', textAlign: 'center', fontSize: '30px', letterSpacing: '.14em', color: col });
+  const chip = T('eyebrow', `${cl[0]}&nbsp; ${cl[1]}`, 0, BIG ? 255 : 250, { width: '1080px', textAlign: 'center', fontSize: '30px', letterSpacing: '.14em', color: col });
   const card = box({ left: '120px', top: '310px', width: '840px', height: '600px', borderRadius: '44px', background: 'rgba(255,255,255,.07)', border: '2px solid rgba(255,255,255,.14)', boxShadow: '0 30px 80px rgba(0,0,0,.4)' });
   if (r.cat === 'flag') flagBox(card, r.code, 760, 40, 47);
   else { flagBox(card, r.code, 450, 195, 50);

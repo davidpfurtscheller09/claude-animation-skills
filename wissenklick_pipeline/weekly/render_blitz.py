@@ -2,7 +2,7 @@
 Ohne MP3: Musik + Soundeffekte (sofort hochladbar). Mit MP3 (nur die Antworten, ElevenLabs-Text der Woche): Antworten gesprochen."""
 import sys, json, re, subprocess, base64, shutil, difflib, numpy as np, soundfile as sf
 from pathlib import Path
-H = Path(__file__).resolve().parent; WK = int(sys.argv[1]); W = H / 'weeks' / f'W{WK}'
+H = Path(__file__).resolve().parent; WKS = sys.argv[1]; WK = int(''.join(ch for ch in WKS if ch.isdigit())); W = H / 'weeks' / f'W{WKS}'
 args = [a for a in sys.argv[2:] if not a.startswith('--')]; MP3 = args[0] if args and args[0].endswith(('.mp3', '.wav', '.m4a')) else None
 ONLY = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else None
 SH = json.load(open(W / 'week.json')); SR = 48000; SP = 1.1
@@ -39,9 +39,10 @@ for si, s in enumerate(SH):
     key = s['key']; sp_ = [span[li + k] for k in range(len(s['lines']))] if span else None; li += len(s['lines'])
     if ONLY and key not in ONLY: continue
     C = {}; t = 0.0; out = []
-    for i in range(3):
+    NR = len(s['rounds'])
+    for i in range(NR):
         C[f'n{i}'] = round(t, 2); C[f'c{i}'] = round(t + (0 if i == 0 else .35), 2); C[f'p{i}'] = round(C[f'c{i}'] + s['think'][i], 2)
-        rv = 1.2 if i < 2 else 1.3
+        rv = 1.2 if i < NR - 1 else 1.3
         if sp_: x = clip(sp_[i]); out.append((C[f'p{i}'] + .05, x)); rv = max(rv, min(1.6, len(x) / SR + .15))
         t = C[f'p{i}'] + rv
     END = round(t, 2); N = int(END * SR); v = np.zeros(N)
@@ -52,15 +53,15 @@ for si, s in enumerate(SH):
     shutil.copy(d / f'{key}.wb.json', W / f'{key}.wb.json')
     (d / 'template.html').write_text(theme.apply((LW / 'head.html').read_text() + f"const WKLOGO = '{logo}';\n" + (LW / 'flags.js').read_text() + (H / 'body_blitz.js').read_text() + tail))
     if '--snap' in sys.argv:
-        sys.argv = [sys.argv[0], str(d / f'{key}.wb.json'), '--snap', f"0.1,{C['p0'] + .4},{C['n2'] + 2},{END - .1}"]
+        sys.argv = [sys.argv[0], str(d / f'{key}.wb.json'), '--snap', f"0.1,{C['p0'] + .4},{C['n' + str(NR // 2)] + 1.5},{C['n' + str(NR - 1)] + 2},{END - .1}"]
         anim.build(d / 'template.html', {'end': 15.0, 'cues': {}, 'words': [], 'hook': '', 'rounds': [], 'title': '', 'cta': ''}, duration=lambda s_: float(s_['end'])); continue
     mp4 = d / f'{key}.wb.mp4'
     if mp4.exists(): mp4.unlink()
     sys.argv = [sys.argv[0], str(d / f'{key}.wb.json')]
     anim.build(d / 'template.html', {'end': 15.0, 'cues': {}, 'words': [], 'hook': '', 'rounds': [], 'title': '', 'cta': ''}, duration=lambda s_: float(s_['end']))
     for w in d.glob('work-*'): shutil.rmtree(w, ignore_errors=True)
-    fin = OUTD / f'WissenKlick_W{WK}_{s["nr"]:02d}_{key}{"_stimme" if MP3 else ""}.mp4'
+    fin = OUTD / f'WissenKlick_W{WK}_{s["nr"]:02d}_{key}{"_stimme" if MP3 else ""}{"_" + WKS if WKS != str(WK) else ""}.mp4'
     subprocess.run(['python3', str(H / 'pops_blitz.py'), key, str(fin), f'{key}.voice.wav'], cwd=W, check=True, capture_output=True)
     lufs = subprocess.run(f"ffmpeg -i '{fin}' -af ebur128 -f null - 2>&1 | grep -E '^ +I:' | tail -1", shell=True, capture_output=True, text=True).stdout.split()[1]
     rep.append(f'{fin.name}  {END:.1f}s  {lufs} LUFS'); print('  ✓', rep[-1], flush=True)
-shutil.copy(W / f'W{WK}_Upload.txt', OUTD); print('\n'.join(['FERTIG'] + rep))
+shutil.copy(W / f'W{WKS}_Upload.txt', OUTD); print('\n'.join(['FERTIG'] + rep))
