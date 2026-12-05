@@ -58,7 +58,22 @@
   "PL",
   "EG",
   "QA",
-  "BS"
+  "BS",
+  "CZ",
+  "GB",
+  "FJ",
+  "VN",
+  "TR",
+  "EC",
+  "IN",
+  "CA",
+  "KM",
+  "NZ",
+  "IT",
+  "TV",
+  "IS",
+  "US",
+  "VE"
  ],
  "cap": [
   "US",
@@ -85,7 +100,22 @@
   "CA",
   "JM",
   "EC",
-  "BO"
+  "BO",
+  "MA",
+  "GR",
+  "SC",
+  "AU",
+  "DE",
+  "CM",
+  "RO",
+  "CO",
+  "PW",
+  "LT",
+  "HU",
+  "CI",
+  "FR",
+  "TD",
+  "LU"
  ],
  "cur": [
   "HU",
@@ -108,7 +138,19 @@
   "EC",
   "CH",
   "IN",
-  "MA"
+  "MA",
+  "AR",
+  "BR",
+  "PY",
+  "CL",
+  "NO",
+  "SV",
+  "JM",
+  "PL",
+  "HT",
+  "MH",
+  "TH",
+  "CN"
  ],
  "weeks": {
   "4": {
@@ -184,6 +226,56 @@
     "CH",
     "IN",
     "MA"
+   ]
+  },
+  "5": {
+   "flags": [
+    "CZ",
+    "GB",
+    "FJ",
+    "VN",
+    "TR",
+    "EC",
+    "IN",
+    "CA",
+    "KM",
+    "NZ",
+    "IT",
+    "TV",
+    "IS",
+    "US",
+    "VE"
+   ],
+   "cap": [
+    "MA",
+    "GR",
+    "SC",
+    "AU",
+    "DE",
+    "CM",
+    "RO",
+    "CO",
+    "PW",
+    "LT",
+    "HU",
+    "CI",
+    "FR",
+    "TD",
+    "LU"
+   ],
+   "cur": [
+    "AR",
+    "BR",
+    "PY",
+    "CL",
+    "NO",
+    "SV",
+    "JM",
+    "PL",
+    "HT",
+    "MH",
+    "TH",
+    "CN"
    ]
   }
  }

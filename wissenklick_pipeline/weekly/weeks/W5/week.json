@@ -1,0 +1,985 @@
+[
+ {
+  "key": "b_f1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Runde 3 ist richtig gemein 😈",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "CZ",
+    "name": "Tschechien",
+    "note": "",
+    "twin": null,
+    "say": "Tschechien",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "GB",
+    "name": "Großbritannien",
+    "note": "",
+    "twin": null,
+    "say": "Großbritannien",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "FJ",
+    "name": "Fidschi",
+    "note": "Nicht Tuvalu!",
+    "twin": "TV",
+    "say": "Fidschi",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Tschechien!"
+   ],
+   [
+    "ans",
+    "[excited] Großbritannien!"
+   ],
+   [
+    "ans",
+    "[excited] Fidschi!"
+   ]
+  ],
+  "yt": "Welches Land? Runde 3 ist fies 🧠",
+  "pin": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "desc": "Drei Runden, kaum Zeit: Tschechien · Großbritannien – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "tschechien flagge",
+   "großbritannien flagge",
+   "fidschi flagge"
+  ],
+  "nr": 1
+ },
+ {
+  "key": "b_h1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "cap",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Blitz.</span>",
+  "hook": "Runde 3 knackt fast keiner 👀",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "MA",
+    "label": "Marokko",
+    "name": "Rabat",
+    "note": "Nicht Casablanca!",
+    "say": "Rabat",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "GR",
+    "label": "Griechenland",
+    "name": "Athen",
+    "note": "",
+    "say": "Athen",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "SC",
+    "label": "Seychellen",
+    "name": "Victoria",
+    "note": "",
+    "say": "Victoria",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Rabat!"
+   ],
+   [
+    "ans",
+    "[excited] Athen!"
+   ],
+   [
+    "ans",
+    "[excited] Victoria!"
+   ]
+  ],
+  "yt": "Kennst du alle 3 Hauptstädte? 🌍",
+  "pin": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "desc": "Drei Runden, kaum Zeit: Marokko → Rabat · Griechenland → Athen – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt marokko",
+   "hauptstadt griechenland",
+   "hauptstadt seychellen"
+  ],
+  "nr": 2
+ },
+ {
+  "key": "b_m1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Wette, du scheiterst an Runde 3?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "IS",
+    "name": "Island",
+    "note": "Nicht Norwegen!",
+    "twin": "NO",
+    "say": "Island",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "FR",
+    "label": "Frankreich",
+    "name": "Paris",
+    "note": "",
+    "say": "Paris",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "MH",
+    "label": "Marshallinseln",
+    "name": "US-Dollar",
+    "note": "Keine eigene Währung!",
+    "say": "US-Dollar",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Island!"
+   ],
+   [
+    "ans",
+    "[excited] Paris!"
+   ],
+   [
+    "ans",
+    "[excited] US-Dollar!"
+   ]
+  ],
+  "yt": "Geo-Mix: Runde 3 ist fies ⏱️",
+  "pin": "Mal ehrlich: Wer hat bei Runde 3 kurz gezögert? 😅",
+  "desc": "Drei Runden, kaum Zeit: Island · Frankreich → Paris – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "island flagge",
+   "hauptstadt frankreich",
+   "währung marshallinseln"
+  ],
+  "nr": 3
+ },
+ {
+  "key": "b_w1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "cur",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Schaffst du alle 3 ohne Pause?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "AR",
+    "label": "Argentinien",
+    "name": "Argentinischer Peso",
+    "note": "",
+    "say": "Argentinischer Peso",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "BR",
+    "label": "Brasilien",
+    "name": "Real",
+    "note": "",
+    "say": "Real",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "PY",
+    "label": "Paraguay",
+    "name": "Guaraní",
+    "note": "",
+    "say": "Guaraní",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Argentinischer Peso!"
+   ],
+   [
+    "ans",
+    "[excited] Real!"
+   ],
+   [
+    "ans",
+    "[excited] Guaraní!"
+   ]
+  ],
+  "yt": "Währung 3 weiß fast keiner 🧠",
+  "pin": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "desc": "Drei Runden, kaum Zeit: Argentinien → Argentinischer Peso · Brasilien → Real – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "währungen der welt",
+   "währungs quiz",
+   "welche währung",
+   "währung argentinien",
+   "währung brasilien",
+   "währung paraguay"
+  ],
+  "nr": 4
+ },
+ {
+  "key": "b_f2",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Wette, du scheiterst an Runde 3?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "VN",
+    "name": "Vietnam",
+    "note": "",
+    "twin": null,
+    "say": "Vietnam",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "TR",
+    "name": "Türkei",
+    "note": "",
+    "twin": null,
+    "say": "Türkei",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "EC",
+    "name": "Ecuador",
+    "note": "Nicht Kolumbien!",
+    "twin": "CO",
+    "say": "Ecuador",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Vietnam!"
+   ],
+   [
+    "ans",
+    "[excited] Türkei!"
+   ],
+   [
+    "ans",
+    "[excited] Ecuador!"
+   ]
+  ],
+  "yt": "Nur Profis erkennen Flagge 3 🌍",
+  "pin": "Wer hatte alle 3? Ehrlich bleiben 😄",
+  "desc": "Drei Runden, kaum Zeit: Vietnam · Türkei – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "vietnam flagge",
+   "türkei flagge",
+   "ecuador flagge"
+  ],
+  "nr": 5
+ },
+ {
+  "key": "b_h2",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "cap",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Blitz.</span>",
+  "hook": "Runde 3 ist richtig gemein 😈",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "AU",
+    "label": "Australien",
+    "name": "Canberra",
+    "note": "Nicht Sydney!",
+    "say": "Canberra",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "DE",
+    "label": "Deutschland",
+    "name": "Berlin",
+    "note": "",
+    "say": "Berlin",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "CM",
+    "label": "Kamerun",
+    "name": "Jaunde",
+    "note": "Nicht Douala!",
+    "say": "Jaunde",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Canberra!"
+   ],
+   [
+    "ans",
+    "[excited] Berlin!"
+   ],
+   [
+    "ans",
+    "[excited] Jaunde!"
+   ]
+  ],
+  "yt": "Hauptstadt-Quiz: Runde 3 ist fies ⏱️",
+  "pin": "Wer hatte alle 3? Ehrlich bleiben 😄",
+  "desc": "Drei Runden, kaum Zeit: Australien → Canberra · Deutschland → Berlin – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt australien",
+   "hauptstadt deutschland",
+   "hauptstadt kamerun"
+  ],
+  "nr": 6
+ },
+ {
+  "key": "b_m2",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Nur Profis schaffen alle 3 🧠",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "TH",
+    "label": "Thailand",
+    "name": "Baht",
+    "note": "",
+    "say": "Baht",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "US",
+    "name": "USA",
+    "note": "",
+    "twin": null,
+    "say": "USA",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "TD",
+    "label": "Tschad",
+    "name": "N’Djamena",
+    "note": "",
+    "say": "Ndschamena",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Baht!"
+   ],
+   [
+    "ans",
+    "[excited] USA!"
+   ],
+   [
+    "ans",
+    "[excited] Ndschamena!"
+   ]
+  ],
+  "yt": "Flagge, Hauptstadt, Währung 🧠",
+  "pin": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "desc": "Drei Runden, kaum Zeit: Thailand → Baht · USA – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "währung thailand",
+   "usa flagge",
+   "hauptstadt tschad"
+  ],
+  "nr": 7
+ },
+ {
+  "key": "b_w2",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "cur",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Runde 3 knackt fast keiner 👀",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "CL",
+    "label": "Chile",
+    "name": "Chilenischer Peso",
+    "note": "",
+    "say": "Chilenischer Peso",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "NO",
+    "label": "Norwegen",
+    "name": "Norwegische Krone",
+    "note": "",
+    "say": "Norwegische Krone",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "SV",
+    "label": "El Salvador",
+    "name": "US-Dollar",
+    "note": "Keine eigene Währung!",
+    "say": "US-Dollar",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Chilenischer Peso!"
+   ],
+   [
+    "ans",
+    "[excited] Norwegische Krone!"
+   ],
+   [
+    "ans",
+    "[excited] US-Dollar!"
+   ]
+  ],
+  "yt": "Welche Währung? Runde 3 ist fies 💰",
+  "pin": "Wer hatte alle 3? Ehrlich bleiben 😄",
+  "desc": "Drei Runden, kaum Zeit: Chile → Chilenischer Peso · Norwegen → Norwegische Krone – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "währungen der welt",
+   "währungs quiz",
+   "welche währung",
+   "währung chile",
+   "währung norwegen",
+   "währung el salvador"
+  ],
+  "nr": 8
+ },
+ {
+  "key": "b_f3",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Nur Profis schaffen alle 3 🧠",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "IN",
+    "name": "Indien",
+    "note": "Nicht Niger!",
+    "twin": "NE",
+    "say": "Indien",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "CA",
+    "name": "Kanada",
+    "note": "",
+    "twin": null,
+    "say": "Kanada",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "KM",
+    "name": "Komoren",
+    "note": "",
+    "twin": null,
+    "say": "Komoren",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Indien!"
+   ],
+   [
+    "ans",
+    "[excited] Kanada!"
+   ],
+   [
+    "ans",
+    "[excited] Komoren!"
+   ]
+  ],
+  "yt": "Erkennst du alle 3 Flaggen? ⏱️",
+  "pin": "Runde 3: Gewusst oder geraten? 🤔",
+  "desc": "Drei Runden, kaum Zeit: Indien · Kanada – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "indien flagge",
+   "kanada flagge",
+   "komoren flagge"
+  ],
+  "nr": 9
+ },
+ {
+  "key": "b_h3",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "cap",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Blitz.</span>",
+  "hook": "Wette, du scheiterst an Runde 3?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "RO",
+    "label": "Rumänien",
+    "name": "Bukarest",
+    "note": "",
+    "say": "Bukarest",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "CO",
+    "label": "Kolumbien",
+    "name": "Bogotá",
+    "note": "",
+    "say": "Bogotá",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "PW",
+    "label": "Palau",
+    "name": "Ngerulmud",
+    "note": "Nicht Koror!",
+    "say": "Ngerulmud",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Bukarest!"
+   ],
+   [
+    "ans",
+    "[excited] Bogotá!"
+   ],
+   [
+    "ans",
+    "[excited] Ngerulmud!"
+   ]
+  ],
+  "yt": "Nur Profis kennen Hauptstadt 3 👀",
+  "pin": "Runde 3: Gewusst oder geraten? 🤔",
+  "desc": "Drei Runden, kaum Zeit: Rumänien → Bukarest · Kolumbien → Bogotá – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt rumänien",
+   "hauptstadt kolumbien",
+   "hauptstadt palau"
+  ],
+  "nr": 10
+ },
+ {
+  "key": "b_m3",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Schaffst du alle 3 ohne Pause?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "LU",
+    "label": "Luxemburg",
+    "name": "Luxemburg",
+    "note": "",
+    "say": "Luxemburg",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "CN",
+    "label": "China",
+    "name": "Renminbi (Yuan)",
+    "note": "",
+    "say": "Renminbi",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "VE",
+    "name": "Venezuela",
+    "note": "Nicht Kolumbien!",
+    "twin": "CO",
+    "say": "Venezuela",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Luxemburg!"
+   ],
+   [
+    "ans",
+    "[excited] Renminbi!"
+   ],
+   [
+    "ans",
+    "[excited] Venezuela!"
+   ]
+  ],
+  "yt": "Länder-Mix: Schaffst du alle 3? 🌍",
+  "pin": "Wer hatte alle 3? Ehrlich bleiben 😄",
+  "desc": "Drei Runden, kaum Zeit: Luxemburg → Luxemburg · China → Renminbi (Yuan) – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "hauptstadt luxemburg",
+   "währung china",
+   "venezuela flagge"
+  ],
+  "nr": 11
+ },
+ {
+  "key": "b_w3",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "cur",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Runde 3 ist richtig gemein 😈",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "JM",
+    "label": "Jamaika",
+    "name": "Jamaika-Dollar",
+    "note": "",
+    "say": "Jamaika-Dollar",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "PL",
+    "label": "Polen",
+    "name": "Złoty",
+    "note": "",
+    "say": "Zloty",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "HT",
+    "label": "Haiti",
+    "name": "Gourde",
+    "note": "",
+    "say": "Gourde",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Jamaika-Dollar!"
+   ],
+   [
+    "ans",
+    "[excited] Zloty!"
+   ],
+   [
+    "ans",
+    "[excited] Gourde!"
+   ]
+  ],
+  "yt": "Kennst du alle 3 Währungen? 💰",
+  "pin": "Runde 3: Gewusst oder geraten? 🤔",
+  "desc": "Drei Runden, kaum Zeit: Jamaika → Jamaika-Dollar · Polen → Złoty – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "währungen der welt",
+   "währungs quiz",
+   "welche währung",
+   "währung jamaika",
+   "währung polen",
+   "währung haiti"
+  ],
+  "nr": 12
+ },
+ {
+  "key": "b_f4",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Schaffst du alle 3 ohne Pause?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "NZ",
+    "name": "Neuseeland",
+    "note": "Nicht Australien!",
+    "twin": "AU",
+    "say": "Neuseeland",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "IT",
+    "name": "Italien",
+    "note": "",
+    "twin": null,
+    "say": "Italien",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "TV",
+    "name": "Tuvalu",
+    "note": "Nicht Fidschi!",
+    "twin": "FJ",
+    "say": "Tuvalu",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Neuseeland!"
+   ],
+   [
+    "ans",
+    "[excited] Italien!"
+   ],
+   [
+    "ans",
+    "[excited] Tuvalu!"
+   ]
+  ],
+  "yt": "Flagge 3 erkennt fast keiner 👀",
+  "pin": "Mal ehrlich: Wer hat bei Runde 3 kurz gezögert? 😅",
+  "desc": "Drei Runden, kaum Zeit: Neuseeland · Italien – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "neuseeland flagge",
+   "italien flagge",
+   "tuvalu flagge"
+  ],
+  "nr": 13
+ },
+ {
+  "key": "b_h4",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "cap",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Blitz.</span>",
+  "hook": "Nur Profis schaffen alle 3 🧠",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "LT",
+    "label": "Litauen",
+    "name": "Vilnius",
+    "note": "",
+    "say": "Vilnius",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "HU",
+    "label": "Ungarn",
+    "name": "Budapest",
+    "note": "",
+    "say": "Budapest",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "CI",
+    "label": "Elfenbeinküste",
+    "name": "Yamoussoukro",
+    "note": "Nicht Abidjan!",
+    "say": "Yamoussoukro",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Vilnius!"
+   ],
+   [
+    "ans",
+    "[excited] Budapest!"
+   ],
+   [
+    "ans",
+    "[excited] Yamoussoukro!"
+   ]
+  ],
+  "yt": "Hauptstadt 3 weiß fast keiner 🧠",
+  "pin": "Mal ehrlich: Wer hat bei Runde 3 kurz gezögert? 😅",
+  "desc": "Drei Runden, kaum Zeit: Litauen → Vilnius · Ungarn → Budapest – und Runde 3 ist richtig schwer. Wie weit bist du gekommen?",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt litauen",
+   "hauptstadt ungarn",
+   "hauptstadt elfenbeinküste"
+  ],
+  "nr": 14
+ }
+]

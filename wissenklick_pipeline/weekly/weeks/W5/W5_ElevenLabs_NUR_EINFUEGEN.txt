@@ -1,0 +1,55 @@
+[excited] Tschechien!
+[excited] Großbritannien!
+[excited] Fidschi!
+
+[excited] Rabat!
+[excited] Athen!
+[excited] Victoria!
+
+[excited] Island!
+[excited] Paris!
+[excited] US-Dollar!
+
+[excited] Argentinischer Peso!
+[excited] Real!
+[excited] Guaraní!
+
+[excited] Vietnam!
+[excited] Türkei!
+[excited] Ecuador!
+
+[excited] Canberra!
+[excited] Berlin!
+[excited] Jaunde!
+
+[excited] Baht!
+[excited] USA!
+[excited] Ndschamena!
+
+[excited] Chilenischer Peso!
+[excited] Norwegische Krone!
+[excited] US-Dollar!
+
+[excited] Indien!
+[excited] Kanada!
+[excited] Komoren!
+
+[excited] Bukarest!
+[excited] Bogotá!
+[excited] Ngerulmud!
+
+[excited] Luxemburg!
+[excited] Renminbi!
+[excited] Venezuela!
+
+[excited] Jamaika-Dollar!
+[excited] Zloty!
+[excited] Gourde!
+
+[excited] Neuseeland!
+[excited] Italien!
+[excited] Tuvalu!
+
+[excited] Vilnius!
+[excited] Budapest!
+[excited] Yamoussoukro!

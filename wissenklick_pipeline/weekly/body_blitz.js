@@ -1,0 +1,55 @@
+// ================= WissenKlick Blitz-3 (9:16): 3 Runden Mittel → Leicht → Extrem, Timer ab Frame 0, harter Schnitt nach der letzten Lösung =================
+const DEFS = document.querySelector('defs'), TQ = '#19E3D1', NV = '#0A1433', R = SPEC.rounds, N = R.length;
+const LCOL = ['#19E3D1', '#34C759', '#FF453A'];
+const CATL = { flag: ['🚩', 'FLAGGE', 'Welches Land?'], cap: ['🏛️', 'HAUPTSTADT', 'Hauptstadt?'], cur: ['💰', 'WÄHRUNG', 'Welche Währung?'] };
+['burger', 'refl', 'floorGlow'].forEach(id => { const e = document.getElementById(id); if (e) e.remove(); });
+const box = (st) => { const d = document.createElement('div'); Object.assign(d.style, { position: 'absolute' }, st); cam.appendChild(d); gsap.set(d, { autoAlpha: 0 }); return d; };
+const flagBox = (parent, code, w, left, top) => { const h = w * 2 / 3, sv = document.createElementNS(NS, 'svg'); sv.setAttribute('width', w); sv.setAttribute('height', h); Object.assign(sv.style, { position: 'absolute', left: left + 'px', top: top + 'px' }); parent.appendChild(sv); flagW(sv, code, 0, 0, w); return sv; };
+// header: hook (only text, never spoken) + title
+const hook = T('head', '', 0, 48, { width: '1080px', textAlign: 'center', fontSize: '46px', color: '#fff' });
+hook.innerHTML = `<span style="display:inline-block;background:#FF453A;padding:10px 28px;border-radius:22px">${SPEC.hook}</span>`; gsap.set(hook, { autoAlpha: 1 });
+tl.fromTo(hook, { scale: 1 }, { scale: 1.07, duration: .18, yoyo: true, repeat: 3, ease: 'sine.inOut', transformOrigin: '50% 50%' }, 0);
+// level ladder with labels
+const lad = R.map((r, i) => { const b = box({ left: (90 + i * 306) + 'px', top: '150px', width: '290px', height: '64px', borderRadius: '32px', boxSizing: 'border-box', border: '3px solid rgba(255,255,255,.18)', background: 'rgba(255,255,255,.05)',
+  fontFamily: 'Inter Tight', fontWeight: 800, fontSize: '28px', letterSpacing: '.08em', lineHeight: '58px', textAlign: 'center', color: 'rgba(255,255,255,.45)' }); b.textContent = `${i + 1} · ${r.lvl}`; gsap.set(b, { autoAlpha: 1 }); return b; });
+const bug = T('eyebrow', 'Wissen<span style="color:' + TQ + '">Klick</span>', 0, 1640, { width: '1080px', textAlign: 'center', fontSize: '26px', letterSpacing: '.08em', color: '#fff' }); gsap.set(bug, { autoAlpha: .85 });
+const setLad = (i, t) => { const on = { background: LCOL[i], borderColor: LCOL[i], color: NV };
+  if (t === 0) gsap.set(lad[i], on); else { tl.to(lad[i], Object.assign({ duration: .2 }, on), t); tl.fromTo(lad[i], { scale: 1.25 }, { scale: 1, duration: .35, ease: 'back.out(2.5)', immediateRender: false }, t); }
+  if (i) tl.to(lad[i - 1], { background: 'rgba(25,227,209,.18)', borderColor: 'rgba(25,227,209,.5)', color: '#fff', duration: .2 }, t); };
+R.forEach((r, i) => { const t0 = C['n' + i], cd = C['c' + i], tp = C['p' + i], last = i === N - 1, tE = last ? END + 1 : C['n' + (i + 1)] - .15, col = LCOL[i], f0 = i === 0, cl = CATL[r.cat];
+  setLad(i, t0);
+  const chip = T('eyebrow', `${cl[0]}&nbsp; ${cl[1]}`, 0, 250, { width: '1080px', textAlign: 'center', fontSize: '30px', letterSpacing: '.14em', color: col });
+  const card = box({ left: '120px', top: '310px', width: '840px', height: '600px', borderRadius: '44px', background: 'rgba(255,255,255,.07)', border: '2px solid rgba(255,255,255,.14)', boxShadow: '0 30px 80px rgba(0,0,0,.4)' });
+  if (r.cat === 'flag') flagBox(card, r.code, 760, 40, 47);
+  else { flagBox(card, r.code, 450, 195, 50);
+    const nm = document.createElement('div'); Object.assign(nm.style, { position: 'absolute', left: '0', top: '400px', width: '840px', textAlign: 'center', fontFamily: 'Inter Tight', fontWeight: 800, fontSize: r.label.length > 14 ? '62px' : '78px', color: '#fff', whiteSpace: 'nowrap' });
+    nm.textContent = r.label; card.appendChild(nm); }
+  if (f0) gsap.set([card, chip], { autoAlpha: 1 });
+  else { tl.fromTo(card, { autoAlpha: 0, scale: .7, rotation: -5 }, { autoAlpha: 1, scale: 1, rotation: 0, duration: .35, ease: 'back.out(1.8)', immediateRender: false }, t0); inn(chip, t0, .3); }
+  tl.to([card, chip], { autoAlpha: 0, x: -90, duration: .15, ease: 'power2.in' }, tE);
+  const q = T('head', cl[2], 0, 960, { width: '1080px', textAlign: 'center', fontSize: '70px' }); if (f0) gsap.set(q, { autoAlpha: 1 }); else inn(q, t0 + .05, .3); out(q, tp - .05);
+  // timer
+  const bar = box({ left: '240px', top: '1080px', width: '600px', height: '14px', borderRadius: '7px', background: 'rgba(255,255,255,.15)', overflow: 'hidden' }); const bf = document.createElement('div'); Object.assign(bf.style, { width: '100%', height: '100%', background: col, transformOrigin: '0 50%' }); bar.appendChild(bf);
+  const num = T('num', String(Math.round(tp - cd)), 475, 1120, { width: '130px', height: '130px', lineHeight: '130px', textAlign: 'center', fontSize: '76px', color: NV, background: col, borderRadius: '65px' });
+  if (f0) gsap.set([bar, num], { autoAlpha: 1 }); else tl.to([bar, num], { autoAlpha: 1, duration: .12 }, cd - .1);
+  tl.fromTo(bf, { scaleX: 1 }, { scaleX: 0, duration: tp - cd, ease: 'none', immediateRender: f0 }, cd);
+  const NS_ = Math.max(1, Math.round(tp - cd)); for (let k = 0; k < NS_; k++) { const tk = cd + k * (tp - cd) / NS_, n = NS_ - k; tl.call(() => num.textContent = n, null, tk); tl.fromTo(num, { scale: 1.3 }, { scale: 1, duration: .3, ease: 'back.out(2.5)', immediateRender: false }, tk); }
+  tl.to([bar, num], { autoAlpha: 0, duration: .12 }, tp);
+  // reveal
+  const ans = T('head', `<span style="color:${TQ}">✓</span> ${r.name}`, 0, 955, { width: '1080px', textAlign: 'center', fontSize: r.name.length > 17 ? '58px' : r.name.length > 12 ? '68px' : '80px' });
+  tl.fromTo(ans, { autoAlpha: 0, scale: 1.4 }, { autoAlpha: 1, scale: 1, duration: .3, ease: 'back.out(2.4)', immediateRender: false }, tp); out(ans, tE);
+  tl.to(card, { borderColor: TQ, boxShadow: `0 0 0 10px ${TQ}, 0 30px 80px rgba(0,0,0,.4)`, duration: .15 }, tp);
+  tl.fromTo(card, { scale: 1 }, { scale: 1.04, duration: .13, yoyo: true, repeat: 1, immediateRender: false }, tp);
+  tl.fromTo(cam, { x: 0 }, { x: 6, duration: .04, yoyo: true, repeat: 3, ease: 'none', immediateRender: false }, tp + .02); tl.set(cam, { x: 0 }, tp + .2);
+  if (r.note) { const nb = box({ left: '0', top: '1090px', width: '1080px', textAlign: 'center' });
+    nb.innerHTML = `<span style="display:inline-flex;align-items:center;gap:18px;padding:12px 30px;border-radius:26px;background:rgba(255,69,58,.14);border:2px solid rgba(255,69,58,.55);font-family:'Inter Tight';font-weight:800;font-size:40px;color:#fff">${r.twin ? '<svg class="tw" width="96" height="64"></svg>' : ''}<span style="color:#FF8A80">✗</span>${r.note}</span>`;
+    if (r.twin) flagW(nb.querySelector('.tw'), r.twin, 0, 0, 96);
+    tl.fromTo(nb, { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .22, ease: 'back.out(2)', immediateRender: false }, tp + .1); tl.to(nb, { autoAlpha: 0, duration: .12 }, tE); }
+  if (last) {
+    const fl = box({ left: '0', top: '0', width: '1080px', height: '1920px', background: 'radial-gradient(circle at 50% 45%, rgba(255,69,58,0) 30%, rgba(255,69,58,.45) 100%)' });
+    tl.fromTo(fl, { autoAlpha: 0 }, { autoAlpha: 1, duration: .1, yoyo: true, repeat: 3, ease: 'none', immediateRender: false }, t0);
+    tl.fromTo(lad[i], { x: 0 }, { x: 7, duration: .05, yoyo: true, repeat: 7, ease: 'none', immediateRender: false }, t0 + .1);
+    const cta = T('', `<span style="display:inline-block;padding:14px 32px;border-radius:40px;background:${TQ};color:${NV};font-family:'Inter Tight';font-weight:800;font-size:38px">${SPEC.cta}</span>`, 0, 1330, { width: '1080px', textAlign: 'center' });
+    tl.fromTo(cta, { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .3, ease: 'back.out(2)', immediateRender: false }, cd + 1.5); }
+});
+tl.to({}, { duration: END, ease: 'none', onUpdate: function () { const t = this.time(); gsap.set(cam, { scale: 1 + .015 * Math.sin(t * 1.3), y: 5 * Math.sin(t * .9) }); } }, 0);
