@@ -71,10 +71,10 @@ for si, s in enumerate(SH):
         t = C[f'p{i}'] + rv
     # extra lines (stinging comments): hook at 0, tn<i> at round start, tm<i> mid-countdown – never extend the video
     if sp_:
-        for li, (role, _) in enumerate(s['lines']):
-            if role == 'hook': out.append((.05, HK[s['hook2']] if s.get('hook2') in HK else clip(sp_[li])))
-            elif role[:2] == 'tn': i = int(role[2:]); out.append((C[f'n{i}'] + .12, clip(sp_[li])))
-            elif role[:2] == 'tm': i = int(role[2:]); out.append((C[f'c{i}'] + s['think'][i] * .45, clip(sp_[li])))
+        for lj, (role, _) in enumerate(s['lines']):
+            if role == 'hook': out.append((.05, HK[s['hook2']] if s.get('hook2') in HK else clip(sp_[lj])))
+            elif role[:2] == 'tn': i = int(role[2:]); out.append((C[f'n{i}'] + .12, clip(sp_[lj])))
+            elif role[:2] == 'tm': i = int(role[2:]); out.append((C[f'c{i}'] + s['think'][i] * .45, clip(sp_[lj])))
         out.sort(key=lambda o: o[0])
         for k in range(1, len(out)):  # Stichelei überlappt → direkt nach dem vorigen Satz einsetzen
             pe = out[k - 1][0] + len(out[k - 1][1]) / SR
