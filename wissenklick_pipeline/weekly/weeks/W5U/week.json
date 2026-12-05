@@ -1,0 +1,434 @@
+[
+ {
+  "key": "t1_flaggen_abcd",
+  "nr": 1,
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Nur 1 % schafft alle 3",
+  "bighook": true,
+  "cta": "Wo bist du rausgeflogen? 1, 2 oder 3 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "NZ",
+    "name": "Neuseeland",
+    "note": "Nicht Australien!",
+    "twin": "AU",
+    "lvl": "MITTEL",
+    "say": "Neuseeland",
+    "opts": [
+     "Australien",
+     "Fidschi",
+     "Neuseeland",
+     "Großbritannien"
+    ],
+    "ans": 2
+   },
+   {
+    "cat": "flag",
+    "code": "IE",
+    "name": "Irland",
+    "note": "Nicht Elfenbeinküste!",
+    "twin": "CI",
+    "lvl": "LEICHT",
+    "say": "Irland",
+    "opts": [
+     "Irland",
+     "Italien",
+     "Elfenbeinküste",
+     "Mexiko"
+    ],
+    "ans": 0
+   },
+   {
+    "cat": "flag",
+    "code": "LI",
+    "name": "Liechtenstein",
+    "note": "Nicht Haiti!",
+    "twin": "HT",
+    "lvl": "EXTREM",
+    "say": "Liechtenstein",
+    "opts": [
+     "Haiti",
+     "Luxemburg",
+     "Monaco",
+     "Liechtenstein"
+    ],
+    "ans": 3
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "rv": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gap": 0.5,
+  "lines": [
+   [
+    "hook",
+    "[excited] Nur ein Prozent schafft alle drei!"
+   ],
+   [
+    "ans",
+    "[excited] Neuseeland – nicht Australien!"
+   ],
+   [
+    "tn1",
+    "[playful] Die nächste ist easy … oder?"
+   ],
+   [
+    "ans",
+    "[excited] Irland!"
+   ],
+   [
+    "tn2",
+    "[dramatic] Jetzt wird’s richtig fies!"
+   ],
+   [
+    "tm2",
+    "[whispers] Na? Keine Ahnung?"
+   ],
+   [
+    "ans",
+    "[excited] Liechtenstein – die Krone verrät’s!"
+   ]
+  ],
+  "yt": "Erkennst du alle 3 Flaggen? 🚩",
+  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?",
+  "topic": "Flaggen-Quiz",
+  "hook2": "[excited] Flaggen-Quiz! Nur ein Prozent schafft alle drei!",
+  "cover": 0.1,
+  "cover_icon": "🚩"
+ },
+ {
+  "key": "t2_waehrung_abcd",
+  "nr": 2,
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Nur 1 % schafft alle 3",
+  "bighook": true,
+  "cta": "Wo bist du rausgeflogen? 1, 2 oder 3 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "CZ",
+    "label": "Tschechien",
+    "name": "Tschechische Krone",
+    "note": "Kein Euro!",
+    "lvl": "MITTEL",
+    "say": "Tschechische Krone",
+    "opts": [
+     "Euro",
+     "Tschechische Krone",
+     "Złoty",
+     "Forint"
+    ],
+    "ans": 1
+   },
+   {
+    "cat": "cur",
+    "code": "DK",
+    "label": "Dänemark",
+    "name": "Dänische Krone",
+    "note": "Kein Euro!",
+    "lvl": "LEICHT",
+    "say": "Dänische Krone",
+    "opts": [
+     "Schwedische Krone",
+     "Euro",
+     "Pfund",
+     "Dänische Krone"
+    ],
+    "ans": 3
+   },
+   {
+    "cat": "cur",
+    "code": "EC",
+    "label": "Ecuador",
+    "name": "US-Dollar",
+    "note": "Keine eigene Währung!",
+    "lvl": "EXTREM",
+    "say": "US-Dollar",
+    "opts": [
+     "Sucre",
+     "US-Dollar",
+     "Peso",
+     "Bolívar"
+    ],
+    "ans": 1
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "rv": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gap": 0.5,
+  "lines": [
+   [
+    "hook",
+    "[excited] Nur ein Prozent schafft alle drei!"
+   ],
+   [
+    "ans",
+    "[excited] Tschechische Krone – kein Euro!"
+   ],
+   [
+    "tn1",
+    "[playful] Die weißt du sicher … oder?"
+   ],
+   [
+    "ans",
+    "[excited] Dänische Krone!"
+   ],
+   [
+    "tn2",
+    "[dramatic] Jetzt wird’s richtig fies!"
+   ],
+   [
+    "tm2",
+    "[whispers] Tick … tack …"
+   ],
+   [
+    "ans",
+    "[excited] Der US-Dollar!"
+   ]
+  ],
+  "yt": "Kein Euro! Welche Währung? 💰",
+  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?",
+  "topic": "Währungs-Quiz",
+  "hook2": "[excited] Währungs-Quiz! Nur ein Prozent schafft alle drei!",
+  "cover": 0.1,
+  "cover_icon": "💰"
+ },
+ {
+  "key": "t3_hauptstadt_abcd",
+  "nr": 3,
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Falle.</span>",
+  "hook": "Nur 1 % schafft alle 3",
+  "bighook": true,
+  "cta": "Wo bist du rausgeflogen? 1, 2 oder 3 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "AU",
+    "label": "Australien",
+    "name": "Canberra",
+    "note": "Nicht Sydney!",
+    "lvl": "MITTEL",
+    "say": "Canberra",
+    "opts": [
+     "Sydney",
+     "Melbourne",
+     "Canberra",
+     "Perth"
+    ],
+    "ans": 2
+   },
+   {
+    "cat": "cap",
+    "code": "CA",
+    "label": "Kanada",
+    "name": "Ottawa",
+    "note": "Nicht Toronto!",
+    "lvl": "SCHWER",
+    "say": "Ottawa",
+    "opts": [
+     "Ottawa",
+     "Toronto",
+     "Vancouver",
+     "Montreal"
+    ],
+    "ans": 0
+   },
+   {
+    "cat": "cap",
+    "code": "MM",
+    "label": "Myanmar",
+    "name": "Naypyidaw",
+    "note": "Nicht Rangun!",
+    "lvl": "EXTREM",
+    "say": "Naypyidaw",
+    "opts": [
+     "Rangun",
+     "Mandalay",
+     "Hanoi",
+     "Naypyidaw"
+    ],
+    "ans": 3
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "rv": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gap": 0.5,
+  "lines": [
+   [
+    "hook",
+    "[excited] Nur ein Prozent schafft alle drei!"
+   ],
+   [
+    "ans",
+    "[excited] Canberra – nicht Sydney!"
+   ],
+   [
+    "tn1",
+    "[playful] Jeder sagt jetzt Toronto …"
+   ],
+   [
+    "ans",
+    "[excited] Ottawa!"
+   ],
+   [
+    "tn2",
+    "[dramatic] Die kennt fast niemand!"
+   ],
+   [
+    "tm2",
+    "[whispers] Na? Schon aufgegeben?"
+   ],
+   [
+    "ans",
+    "[excited] Naypyidaw!"
+   ]
+  ],
+  "yt": "Hauptstadt-Falle: Wer rät richtig? 🏛️",
+  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?",
+  "topic": "Hauptstadt-Quiz",
+  "hook2": "[excited] Hauptstadt-Quiz! Nur ein Prozent schafft alle drei!",
+  "cover": 0.1,
+  "cover_icon": "🏛️"
+ },
+ {
+  "key": "t4_kombi_abcd",
+  "nr": 4,
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "title": "Kombi-<span style=\"color:#19E3D1\">Boss.</span>",
+  "hook": "Nur 1 % schafft alle 3",
+  "bighook": true,
+  "cta": "Wo bist du rausgeflogen? 1, 2 oder 3 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "MX",
+    "name": "Mexiko",
+    "note": "Nicht Italien!",
+    "twin": "IT",
+    "lvl": "MITTEL",
+    "say": "Mexiko",
+    "opts": [
+     "Italien",
+     "Mexiko",
+     "Irland",
+     "Ungarn"
+    ],
+    "ans": 1
+   },
+   {
+    "cat": "cap",
+    "code": "TR",
+    "label": "Türkei",
+    "name": "Ankara",
+    "note": "Nicht Istanbul!",
+    "lvl": "SCHWER",
+    "say": "Ankara",
+    "opts": [
+     "Istanbul",
+     "Izmir",
+     "Ankara",
+     "Antalya"
+    ],
+    "ans": 2
+   },
+   {
+    "cat": "cur",
+    "code": "LA",
+    "label": "Laos",
+    "name": "Kip",
+    "note": "",
+    "lvl": "EXTREM",
+    "say": "Kip",
+    "opts": [
+     "Baht",
+     "Riel",
+     "Đồng",
+     "Kip"
+    ],
+    "ans": 3
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "rv": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gap": 0.5,
+  "lines": [
+   [
+    "hook",
+    "[excited] Nur ein Prozent schafft alle drei!"
+   ],
+   [
+    "ans",
+    "[excited] Mexiko – nicht Italien!"
+   ],
+   [
+    "tn1",
+    "[playful] Vorsicht, Falle!"
+   ],
+   [
+    "ans",
+    "[excited] Ankara – nicht Istanbul!"
+   ],
+   [
+    "tn2",
+    "[dramatic] Boss-Runde: die Währung!"
+   ],
+   [
+    "tm2",
+    "[whispers] Na? Keine Ahnung?"
+   ],
+   [
+    "ans",
+    "[excited] Der Kip!"
+   ]
+  ],
+  "yt": "Flagge, Hauptstadt, Währung 🏛️💰",
+  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?",
+  "topic": "Länder-Mix-Quiz",
+  "hook2": "[excited] Länder-Mix-Quiz! Nur ein Prozent schafft alle drei!",
+  "cover": 0.1,
+  "cover_icon": "🚩🏛️💰"
+ }
+]

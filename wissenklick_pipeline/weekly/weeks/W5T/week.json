@@ -80,7 +80,11 @@
    ]
   ],
   "yt": "Erkennst du alle 3 Flaggen? 🚩",
-  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?"
+  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?",
+  "topic": "Flaggen-Quiz",
+  "hook2": "[excited] Flaggen-Quiz! Nur ein Prozent schafft alle drei!",
+  "cover": 0.1,
+  "cover_icon": "🚩"
  },
  {
   "key": "t2_waehrung",
@@ -163,7 +167,11 @@
    ]
   ],
   "yt": "Kein Euro! Welche Währung? 💰",
-  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?"
+  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?",
+  "topic": "Währungs-Quiz",
+  "hook2": "[excited] Währungs-Quiz! Nur ein Prozent schafft alle drei!",
+  "cover": 0.1,
+  "cover_icon": "💰"
  },
  {
   "key": "t3_hauptstadt",
@@ -246,7 +254,11 @@
    ]
   ],
   "yt": "Hauptstadt-Falle: Wer rät richtig? 🏛️",
-  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?"
+  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?",
+  "topic": "Hauptstadt-Quiz",
+  "hook2": "[excited] Hauptstadt-Quiz! Nur ein Prozent schafft alle drei!",
+  "cover": 0.1,
+  "cover_icon": "🏛️"
  },
  {
   "key": "t4_kombi",
@@ -329,6 +341,10 @@
    ]
   ],
   "yt": "Flagge, Hauptstadt, Währung 🏛️💰",
-  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?"
+  "pin": "Bei Frage 3 hätte ich selbst kurz überlegen müssen 😅 Wie weit seid ihr gekommen?",
+  "topic": "Länder-Mix-Quiz",
+  "hook2": "[excited] Länder-Mix-Quiz! Nur ein Prozent schafft alle drei!",
+  "cover": 0.1,
+  "cover_icon": "🚩🏛️💰"
  }
 ]
