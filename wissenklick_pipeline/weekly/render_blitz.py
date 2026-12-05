@@ -27,6 +27,7 @@ if MP3:
     assert dp[L, S] > NEG / 2, 'Zuordnung unmöglich – stimmt das MP3 zum Text dieser Woche?'
     span = [None] * L; j = S
     for i in range(L, 0, -1): k = bk[i, j]; span[i - 1] = (j - k, j - 1); j -= k
+    if '--plan' in sys.argv: [print(f'  {LINES[i][1][:45]:45s} ⇐ ' + ' | '.join(A[x][2] for x in range(span[i][0], span[i][1] + 1))) for i in range(L)]
     X = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(vo / 'w.mp3'), '-af', f'atempo={SP}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, '<f4')
 def clip(r):
     a, b = r; return np.concatenate([X[int(max(0, A[j][0] - .03) * SR):int((A[j][1] + .06) * SR)] for j in range(a, b + 1)])
@@ -38,18 +39,31 @@ LW = Path('/home/user/laender/wb'); rep = []; li = 0
 for si, s in enumerate(SH):
     key = s['key']; sp_ = [span[li + k] for k in range(len(s['lines']))] if span else None; li += len(s['lines'])
     if ONLY and key not in ONLY: continue
+    AI = [k for k, (r, _) in enumerate(s['lines']) if r == 'ans']
     C = {}; t = 0.0; out = []
     NR = len(s['rounds'])
     for i in range(NR):
-        C[f'n{i}'] = round(t, 2); C[f'c{i}'] = round(t + (0 if i == 0 else .35), 2); C[f'p{i}'] = round(C[f'c{i}'] + s['think'][i], 2)
-        rv = 1.2 if i < NR - 1 else 1.3
-        if sp_: x = clip(sp_[i]); out.append((C[f'p{i}'] + .05, x)); rv = max(rv, min(1.6, len(x) / SR + .15))
+        C[f'n{i}'] = round(t, 2); C[f'c{i}'] = round(t + (0 if i == 0 else s.get('gap', .35)), 2); C[f'p{i}'] = round(C[f'c{i}'] + s['think'][i], 2)
+        rv = s['rv'][i] if 'rv' in s else (1.2 if i < NR - 1 else 1.3)
+        if sp_: x = clip(sp_[AI[i]]); out.append((C[f'p{i}'] + .05, x)); rv = max(rv, min(1.8, len(x) / SR + .1))
         t = C[f'p{i}'] + rv
+    # extra lines (stinging comments): hook at 0, tn<i> at round start, tm<i> mid-countdown – never extend the video
+    if sp_:
+        for li, (role, _) in enumerate(s['lines']):
+            if role == 'hook': out.append((.05, clip(sp_[li])))
+            elif role[:2] == 'tn': i = int(role[2:]); out.append((C[f'n{i}'] + .12, clip(sp_[li])))
+            elif role[:2] == 'tm': i = int(role[2:]); out.append((C[f'c{i}'] + s['think'][i] * .45, clip(sp_[li])))
+        out.sort(key=lambda o: o[0])
+        for k in range(1, len(out)):  # Stichelei überlappt → direkt nach dem vorigen Satz einsetzen
+            pe = out[k - 1][0] + len(out[k - 1][1]) / SR
+            if pe > out[k][0]: out[k] = (pe + .05, out[k][1])
+        for a, b in zip(out, out[1:]):
+            if a[0] + len(a[1]) / SR > b[0] + .05: print(f'  ! {key}: Überlappung bei {b[0]:.2f}s ({a[0] + len(a[1]) / SR - b[0]:.2f}s)')
     END = round(t, 2); N = int(END * SR); v = np.zeros(N)
     for s0, x in out: i0 = int(s0 * SR); v[i0:i0 + len(x)] += x[:max(0, N - i0)]
     sf.write(W / f'{key}.voice.wav', v.astype('float32'), SR)
     d = W / key; d.mkdir(exist_ok=True)
-    json.dump(dict(end=END, cues=C, words=[], hook=s['hook'], title=s['title'], cta=s['cta'], rounds=s['rounds']), open(d / f'{key}.wb.json', 'w'), ensure_ascii=False)
+    json.dump(dict(end=END, cues=C, words=[], bighook=s.get('bighook', False), hook=s['hook'], title=s['title'], cta=s['cta'], rounds=s['rounds']), open(d / f'{key}.wb.json', 'w'), ensure_ascii=False)
     shutil.copy(d / f'{key}.wb.json', W / f'{key}.wb.json')
     (d / 'template.html').write_text(theme.apply((LW / 'head.html').read_text() + f"const WKLOGO = '{logo}';\n" + (LW / 'flags.js').read_text() + (H / 'body_blitz.js').read_text() + tail))
     if '--snap' in sys.argv:

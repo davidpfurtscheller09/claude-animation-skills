@@ -8,7 +8,11 @@ const flagBox = (parent, code, w, left, top) => { const h = w * 2 / 3, sv = docu
 // header: hook (only text, never spoken) + title
 const hook = T('head', '', 0, 48, { width: '1080px', textAlign: 'center', fontSize: '46px', color: '#fff' });
 hook.innerHTML = `<span style="display:inline-block;background:#FF453A;padding:10px 28px;border-radius:22px">${SPEC.hook}</span>`; gsap.set(hook, { autoAlpha: 1 });
-tl.fromTo(hook, { scale: 1 }, { scale: 1.07, duration: .18, yoyo: true, repeat: 3, ease: 'sine.inOut', transformOrigin: '50% 50%' }, 0);
+if (SPEC.bighook) { // Stopp-Reiz: großer Text in der Bildmitte (0:00–0:01), dann klein nach oben
+  gsap.set(hook, { y: 880, scale: 1.8, transformOrigin: '50% 50%', zIndex: 50 });
+  tl.fromTo(hook, { scale: 1.8 }, { scale: 1.95, duration: .25, yoyo: true, repeat: 1, ease: 'sine.inOut', immediateRender: false }, 0.05);
+  tl.to(hook, { y: 0, scale: 1, duration: .35, ease: 'power3.inOut' }, 1.0); }
+else tl.fromTo(hook, { scale: 1 }, { scale: 1.07, duration: .18, yoyo: true, repeat: 3, ease: 'sine.inOut', transformOrigin: '50% 50%' }, 0);
 // level ladder with labels
 const lad = R.map((r, i) => { const w = BIG ? Math.floor(900 / N) - 12 : 290, h = BIG ? 22 : 64;
   const b = box({ left: (BIG ? 90 + i * (w + 12) + 6 : 90 + i * 306) + 'px', top: (BIG ? 160 : 150) + 'px', width: w + 'px', height: h + 'px', borderRadius: (h / 2) + 'px', boxSizing: 'border-box', border: '3px solid rgba(255,255,255,.18)', background: 'rgba(255,255,255,.05)',
@@ -36,7 +40,7 @@ R.forEach((r, i) => { const t0 = C['n' + i], cd = C['c' + i], tp = C['p' + i], l
   if (f0) gsap.set([card, chip], { autoAlpha: 1 });
   else { tl.fromTo(card, { autoAlpha: 0, scale: .7, rotation: -5 }, { autoAlpha: 1, scale: 1, rotation: 0, duration: .35, ease: 'back.out(1.8)', immediateRender: false }, t0); inn(chip, t0, .3); }
   tl.to([card, chip], { autoAlpha: 0, x: -90, duration: .15, ease: 'power2.in' }, tE);
-  const q = T('head', cl[2], 0, 960, { width: '1080px', textAlign: 'center', fontSize: '70px' }); if (f0) gsap.set(q, { autoAlpha: 1 }); else inn(q, t0 + .05, .3); out(q, tp - .05);
+  const q = T('head', cl[2], 0, 960, { width: '1080px', textAlign: 'center', fontSize: '70px' }); if (f0 && SPEC.bighook) inn(q, 1.15, .3); else if (f0) gsap.set(q, { autoAlpha: 1 }); else inn(q, t0 + .05, .3); out(q, tp - .05);
   // timer
   const bar = box({ left: '240px', top: '1080px', width: '600px', height: '14px', borderRadius: '7px', background: 'rgba(255,255,255,.15)', overflow: 'hidden' }); const bf = document.createElement('div'); Object.assign(bf.style, { width: '100%', height: '100%', background: col, transformOrigin: '0 50%' }); bar.appendChild(bf);
   const num = T('num', String(Math.round(tp - cd)), 475, 1120, { width: '130px', height: '130px', lineHeight: '130px', textAlign: 'center', fontSize: '76px', color: NV, background: col, borderRadius: '65px' });
