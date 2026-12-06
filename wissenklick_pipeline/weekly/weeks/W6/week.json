@@ -1,0 +1,1356 @@
+[
+ {
+  "key": "b3_f1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Wette, du scheiterst an Runde 3?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "CL",
+    "name": "Chile",
+    "note": "",
+    "twin": null,
+    "say": "Chile",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "FI",
+    "name": "Finnland",
+    "note": "",
+    "twin": null,
+    "say": "Finnland",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "ST",
+    "name": "São Tomé und Príncipe",
+    "note": "",
+    "twin": null,
+    "say": "São Tomé und Príncipe",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Chile!"
+   ],
+   [
+    "ans",
+    "[excited] Finnland!"
+   ],
+   [
+    "ans",
+    "[excited] São Tomé und Príncipe!"
+   ]
+  ],
+  "yt": "Erkennst du alle 3 Flaggen? ⏱️",
+  "pin": "Wer hatte alle? Ehrlich bleiben 😄",
+  "desc": "3 Runden, kaum Zeit: Chile · Finnland – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "chile flagge",
+   "finnland flagge",
+   "são tomé und príncipe flagge"
+  ],
+  "nr": 1
+ },
+ {
+  "key": "b5_f1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Schaffst du alle 5? 🧠",
+  "cta": "Wie viele von 5? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "AR",
+    "name": "Argentinien",
+    "note": "Nicht Uruguay!",
+    "twin": "UY",
+    "say": "Argentinien",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "DE",
+    "name": "Deutschland",
+    "note": "",
+    "twin": null,
+    "say": "Deutschland",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "MM",
+    "name": "Myanmar",
+    "note": "",
+    "twin": null,
+    "say": "Myanmar",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "UY",
+    "name": "Uruguay",
+    "note": "Nicht Argentinien!",
+    "twin": "AR",
+    "say": "Uruguay",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "CM",
+    "name": "Kamerun",
+    "note": "Nicht Senegal!",
+    "twin": "SN",
+    "say": "Kamerun",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Argentinien!"
+   ],
+   [
+    "ans",
+    "[excited] Deutschland!"
+   ],
+   [
+    "ans",
+    "[excited] Myanmar!"
+   ],
+   [
+    "ans",
+    "[excited] Uruguay!"
+   ],
+   [
+    "ans",
+    "[excited] Kamerun!"
+   ]
+  ],
+  "yt": "5 Flaggen: Wo scheiterst du? 🌍",
+  "pin": "Mal ehrlich: Wer hat bei der letzten Runde gezögert? 😅",
+  "desc": "5 Runden, kaum Zeit: Argentinien · Deutschland – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "argentinien flagge",
+   "deutschland flagge",
+   "myanmar flagge",
+   "uruguay flagge",
+   "kamerun flagge"
+  ],
+  "nr": 2
+ },
+ {
+  "key": "b3_h1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "cap",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Blitz.</span>",
+  "hook": "Nur Profis schaffen alle 3 🧠",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "BR",
+    "label": "Brasilien",
+    "name": "Brasília",
+    "note": "Nicht Rio!",
+    "say": "Brasília",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "PE",
+    "label": "Peru",
+    "name": "Lima",
+    "note": "",
+    "say": "Lima",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "TV",
+    "label": "Tuvalu",
+    "name": "Funafuti",
+    "note": "",
+    "say": "Funafuti",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Brasília!"
+   ],
+   [
+    "ans",
+    "[excited] Lima!"
+   ],
+   [
+    "ans",
+    "[excited] Funafuti!"
+   ]
+  ],
+  "yt": "Nur Profis kennen Hauptstadt 3 👀",
+  "pin": "Letzte Runde: Gewusst oder geraten? 🤔",
+  "desc": "3 Runden, kaum Zeit: Brasilien → Brasília · Peru → Lima – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt brasilien",
+   "hauptstadt peru",
+   "hauptstadt tuvalu"
+  ],
+  "nr": 3
+ },
+ {
+  "key": "b8_m1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Wie weit kommst du? 👀",
+  "cta": "Wie viele von 8? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "VN",
+    "label": "Vietnam",
+    "name": "Đồng",
+    "note": "",
+    "say": "Dong",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "NO",
+    "name": "Norwegen",
+    "note": "",
+    "twin": null,
+    "say": "Norwegen",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "LU",
+    "label": "Luxemburg",
+    "name": "Luxemburg",
+    "note": "",
+    "say": "Luxemburg",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "GH",
+    "label": "Ghana",
+    "name": "Cedi",
+    "note": "",
+    "say": "Cedi",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "SN",
+    "name": "Senegal",
+    "note": "Nicht Kamerun!",
+    "twin": "CM",
+    "say": "Senegal",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cap",
+    "code": "HT",
+    "label": "Haiti",
+    "name": "Port-au-Prince",
+    "note": "",
+    "say": "Port-au-Prince",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cur",
+    "code": "NR",
+    "label": "Nauru",
+    "name": "Australischer Dollar",
+    "note": "",
+    "say": "Australischer Dollar",
+    "lvl": "EXTREM"
+   },
+   {
+    "cat": "flag",
+    "code": "LI",
+    "name": "Liechtenstein",
+    "note": "Nicht Haiti!",
+    "twin": "HT",
+    "say": "Liechtenstein",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Dong!"
+   ],
+   [
+    "ans",
+    "[excited] Norwegen!"
+   ],
+   [
+    "ans",
+    "[excited] Luxemburg!"
+   ],
+   [
+    "ans",
+    "[excited] Cedi!"
+   ],
+   [
+    "ans",
+    "[excited] Senegal!"
+   ],
+   [
+    "ans",
+    "[excited] Port-au-Prince!"
+   ],
+   [
+    "ans",
+    "[excited] Australischer Dollar!"
+   ],
+   [
+    "ans",
+    "[excited] Liechtenstein!"
+   ]
+  ],
+  "yt": "8 Länder-Fragen – wie weit kommst du? 🧠",
+  "pin": "Bei welcher Runde bist du rausgeflogen? 👇",
+  "desc": "8 Runden, kaum Zeit: Vietnam → Đồng · Norwegen – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "währung vietnam",
+   "norwegen flagge",
+   "hauptstadt luxemburg",
+   "währung ghana",
+   "senegal flagge",
+   "hauptstadt haiti"
+  ],
+  "nr": 4
+ },
+ {
+  "key": "b3_w1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "cur",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Schaffst du alle 3 ohne Pause?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "RO",
+    "label": "Rumänien",
+    "name": "Leu",
+    "note": "",
+    "say": "Leu",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "NZ",
+    "label": "Neuseeland",
+    "name": "Neuseeland-Dollar",
+    "note": "",
+    "say": "Neuseeland-Dollar",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "DJ",
+    "label": "Dschibuti",
+    "name": "Dschibuti-Franc",
+    "note": "",
+    "say": "Dschibuti-Franc",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Leu!"
+   ],
+   [
+    "ans",
+    "[excited] Neuseeland-Dollar!"
+   ],
+   [
+    "ans",
+    "[excited] Dschibuti-Franc!"
+   ]
+  ],
+  "yt": "Kennst du alle 3 Währungen? 💰",
+  "pin": "Mal ehrlich: Wer hat bei der letzten Runde gezögert? 😅",
+  "desc": "3 Runden, kaum Zeit: Rumänien → Leu · Neuseeland → Neuseeland-Dollar – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "währungen der welt",
+   "währungs quiz",
+   "welche währung",
+   "währung rumänien",
+   "währung neuseeland",
+   "währung dschibuti"
+  ],
+  "nr": 5
+ },
+ {
+  "key": "b5_h1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "cap",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Blitz.</span>",
+  "hook": "Wie weit kommst du? 👀",
+  "cta": "Wie viele von 5? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "LV",
+    "label": "Lettland",
+    "name": "Riga",
+    "note": "",
+    "say": "Riga",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "CU",
+    "label": "Kuba",
+    "name": "Havanna",
+    "note": "",
+    "say": "Havanna",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "NG",
+    "label": "Nigeria",
+    "name": "Abuja",
+    "note": "Nicht Lagos!",
+    "say": "Abuja",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cap",
+    "code": "LR",
+    "label": "Liberia",
+    "name": "Monrovia",
+    "note": "",
+    "say": "Monrovia",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cap",
+    "code": "SC",
+    "label": "Seychellen",
+    "name": "Victoria",
+    "note": "",
+    "say": "Victoria",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Riga!"
+   ],
+   [
+    "ans",
+    "[excited] Havanna!"
+   ],
+   [
+    "ans",
+    "[excited] Abuja!"
+   ],
+   [
+    "ans",
+    "[excited] Monrovia!"
+   ],
+   [
+    "ans",
+    "[excited] Victoria!"
+   ]
+  ],
+  "yt": "5 Hauptstädte – wie weit kommst du? 🌍",
+  "pin": "Bei welcher Runde bist du rausgeflogen? 👇",
+  "desc": "5 Runden, kaum Zeit: Lettland → Riga · Kuba → Havanna – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt lettland",
+   "hauptstadt kuba",
+   "hauptstadt nigeria",
+   "hauptstadt liberia",
+   "hauptstadt seychellen"
+  ],
+  "nr": 6
+ },
+ {
+  "key": "b3_m1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Runde 3 knackt fast keiner 👀",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "MX",
+    "name": "Mexiko",
+    "note": "Nicht Italien!",
+    "twin": "IT",
+    "say": "Mexiko",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "JP",
+    "label": "Japan",
+    "name": "Tokio",
+    "note": "",
+    "say": "Tokio",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "GN",
+    "label": "Guinea",
+    "name": "Guinea-Franc",
+    "note": "",
+    "say": "Guinea-Franc",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Mexiko!"
+   ],
+   [
+    "ans",
+    "[excited] Tokio!"
+   ],
+   [
+    "ans",
+    "[excited] Guinea-Franc!"
+   ]
+  ],
+  "yt": "Länder-Mix: Schaffst du alle 3? 🌍",
+  "pin": "Bei welcher Runde bist du rausgeflogen? 👇",
+  "desc": "3 Runden, kaum Zeit: Mexiko · Japan → Tokio – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "mexiko flagge",
+   "hauptstadt japan",
+   "währung guinea"
+  ],
+  "nr": 7
+ },
+ {
+  "key": "b5_w1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "cur",
+  "title": "Welche <span style=\"color:#19E3D1\">Währung?</span>",
+  "hook": "Bis Runde 5 schaffst du es nie 😈",
+  "cta": "Wie viele von 5? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "cur",
+    "code": "EE",
+    "label": "Estland",
+    "name": "Euro",
+    "note": "",
+    "say": "Euro",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "AU",
+    "label": "Australien",
+    "name": "Australischer Dollar",
+    "note": "",
+    "say": "Australischer Dollar",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "FJ",
+    "label": "Fidschi",
+    "name": "Fidschi-Dollar",
+    "note": "",
+    "say": "Fidschi-Dollar",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cur",
+    "code": "VE",
+    "label": "Venezuela",
+    "name": "Bolívar",
+    "note": "",
+    "say": "Bolívar",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cur",
+    "code": "MU",
+    "label": "Mauritius",
+    "name": "Mauritius-Rupie",
+    "note": "",
+    "say": "Mauritius-Rupie",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Euro!"
+   ],
+   [
+    "ans",
+    "[excited] Australischer Dollar!"
+   ],
+   [
+    "ans",
+    "[excited] Fidschi-Dollar!"
+   ],
+   [
+    "ans",
+    "[excited] Bolívar!"
+   ],
+   [
+    "ans",
+    "[excited] Mauritius-Rupie!"
+   ]
+  ],
+  "yt": "Schaffst du alle 5 Währungen? 💰",
+  "pin": "Wer hatte alle? Ehrlich bleiben 😄",
+  "desc": "5 Runden, kaum Zeit: Estland → Euro · Australien → Australischer Dollar – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "währungen der welt",
+   "währungs quiz",
+   "welche währung",
+   "währung estland",
+   "währung australien",
+   "währung fidschi",
+   "währung venezuela",
+   "währung mauritius"
+  ],
+  "nr": 8
+ },
+ {
+  "key": "b8_f1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Bis Runde 8 schaffst du es nie 😈",
+  "cta": "Wie viele von 8? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "PE",
+    "name": "Peru",
+    "note": "",
+    "twin": null,
+    "say": "Peru",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "CN",
+    "name": "China",
+    "note": "",
+    "twin": null,
+    "say": "China",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "NZ",
+    "name": "Neuseeland",
+    "note": "Nicht Australien!",
+    "twin": "AU",
+    "say": "Neuseeland",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "LA",
+    "name": "Laos",
+    "note": "",
+    "twin": null,
+    "say": "Laos",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "JM",
+    "name": "Jamaika",
+    "note": "",
+    "twin": null,
+    "say": "Jamaika",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "AE",
+    "name": "VAE",
+    "note": "Nicht Kuwait!",
+    "twin": "KW",
+    "say": "VAE",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "EC",
+    "name": "Ecuador",
+    "note": "Nicht Kolumbien!",
+    "twin": "CO",
+    "say": "Ecuador",
+    "lvl": "EXTREM"
+   },
+   {
+    "cat": "flag",
+    "code": "BS",
+    "name": "Bahamas",
+    "note": "",
+    "twin": null,
+    "say": "Bahamas",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Peru!"
+   ],
+   [
+    "ans",
+    "[excited] China!"
+   ],
+   [
+    "ans",
+    "[excited] Neuseeland!"
+   ],
+   [
+    "ans",
+    "[excited] Laos!"
+   ],
+   [
+    "ans",
+    "[excited] Jamaika!"
+   ],
+   [
+    "ans",
+    "[excited] VAE!"
+   ],
+   [
+    "ans",
+    "[excited] Ecuador!"
+   ],
+   [
+    "ans",
+    "[excited] Bahamas!"
+   ]
+  ],
+  "yt": "Schaffst du alle 8 Flaggen? 🌍",
+  "pin": "Wer hatte alle? Ehrlich bleiben 😄",
+  "desc": "8 Runden, kaum Zeit: Peru · China – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "peru flagge",
+   "china flagge",
+   "neuseeland flagge",
+   "laos flagge",
+   "jamaika flagge",
+   "vae flagge"
+  ],
+  "nr": 9
+ },
+ {
+  "key": "b3_f2",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Flaggen-Quiz & Verwechslungsgefahr",
+  "theme": "flag",
+  "title": "Welches <span style=\"color:#19E3D1\">Land?</span>",
+  "hook": "Runde 3 ist richtig gemein 😈",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "IE",
+    "name": "Irland",
+    "note": "Nicht Italien!",
+    "twin": "IT",
+    "say": "Irland",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "flag",
+    "code": "SE",
+    "name": "Schweden",
+    "note": "",
+    "twin": null,
+    "say": "Schweden",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "UZ",
+    "name": "Usbekistan",
+    "note": "",
+    "twin": null,
+    "say": "Usbekistan",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Irland!"
+   ],
+   [
+    "ans",
+    "[excited] Schweden!"
+   ],
+   [
+    "ans",
+    "[excited] Usbekistan!"
+   ]
+  ],
+  "yt": "Flagge 3 erkennt fast keiner 👀",
+  "pin": "Wer hatte alle? Ehrlich bleiben 😄",
+  "desc": "3 Runden, kaum Zeit: Irland · Schweden – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "flaggen quiz",
+   "flaggen erraten",
+   "welches land ist das",
+   "irland flagge",
+   "schweden flagge",
+   "usbekistan flagge"
+  ],
+  "nr": 10
+ },
+ {
+  "key": "b5_m1",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Alle 5 ohne Pause? ⏱️",
+  "cta": "Wie viele von 5? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "flag",
+    "code": "UA",
+    "name": "Ukraine",
+    "note": "",
+    "twin": null,
+    "say": "Ukraine",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "IT",
+    "label": "Italien",
+    "name": "Rom",
+    "note": "",
+    "say": "Rom",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cur",
+    "code": "SN",
+    "label": "Senegal",
+    "name": "CFA-Franc",
+    "note": "Teilen sich viele Länder!",
+    "say": "CFA-Franc",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "KW",
+    "name": "Kuwait",
+    "note": "Nicht VAE!",
+    "twin": "AE",
+    "say": "Kuwait",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cap",
+    "code": "NE",
+    "label": "Niger",
+    "name": "Niamey",
+    "note": "",
+    "say": "Niamey",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Ukraine!"
+   ],
+   [
+    "ans",
+    "[excited] Rom!"
+   ],
+   [
+    "ans",
+    "[excited] CFA-Franc!"
+   ],
+   [
+    "ans",
+    "[excited] Kuwait!"
+   ],
+   [
+    "ans",
+    "[excited] Niamey!"
+   ]
+  ],
+  "yt": "5 Länder-Fragen: Die letzte ist fies ⏱️",
+  "pin": "Letzte Runde: Gewusst oder geraten? 🤔",
+  "desc": "5 Runden, kaum Zeit: Ukraine · Italien → Rom – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "ukraine flagge",
+   "hauptstadt italien",
+   "währung senegal",
+   "kuwait flagge",
+   "hauptstadt niger"
+  ],
+  "nr": 11
+ },
+ {
+  "key": "b3_h2",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Hauptstädte-Quiz",
+  "theme": "cap",
+  "title": "Hauptstadt-<span style=\"color:#19E3D1\">Blitz.</span>",
+  "hook": "Wette, du scheiterst an Runde 3?",
+  "cta": "1, 2 oder 3 – wo bist du rausgeflogen? 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "VN",
+    "label": "Vietnam",
+    "name": "Hanoi",
+    "note": "Nicht Ho-Chi-Minh-Stadt!",
+    "say": "Hanoi",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "DK",
+    "label": "Dänemark",
+    "name": "Kopenhagen",
+    "note": "",
+    "say": "Kopenhagen",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "cap",
+    "code": "MH",
+    "label": "Marshallinseln",
+    "name": "Majuro",
+    "note": "",
+    "say": "Majuro",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Hanoi!"
+   ],
+   [
+    "ans",
+    "[excited] Kopenhagen!"
+   ],
+   [
+    "ans",
+    "[excited] Majuro!"
+   ]
+  ],
+  "yt": "Hauptstadt 3 weiß fast keiner 🧠",
+  "pin": "Letzte Runde: Gewusst oder geraten? 🤔",
+  "desc": "3 Runden, kaum Zeit: Vietnam → Hanoi · Dänemark → Kopenhagen – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "hauptstädte quiz",
+   "hauptstadt quiz",
+   "hauptstädte der welt",
+   "hauptstadt vietnam",
+   "hauptstadt dänemark",
+   "hauptstadt marshallinseln"
+  ],
+  "nr": 12
+ },
+ {
+  "key": "b8_m2",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Alle 8 ohne Pause? ⏱️",
+  "cta": "Wie viele von 8? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "LT",
+    "label": "Litauen",
+    "name": "Vilnius",
+    "note": "",
+    "say": "Vilnius",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "US",
+    "label": "USA",
+    "name": "US-Dollar",
+    "note": "",
+    "say": "US-Dollar",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "EG",
+    "name": "Ägypten",
+    "note": "Nicht Jemen!",
+    "twin": "YE",
+    "say": "Ägypten",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cap",
+    "code": "BH",
+    "label": "Bahrain",
+    "name": "Manama",
+    "note": "",
+    "say": "Manama",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cur",
+    "code": "MC",
+    "label": "Monaco",
+    "name": "Euro",
+    "note": "Obwohl nicht in der EU!",
+    "say": "Euro",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "flag",
+    "code": "NG",
+    "name": "Nigeria",
+    "note": "",
+    "twin": null,
+    "say": "Nigeria",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cap",
+    "code": "BO",
+    "label": "Bolivien",
+    "name": "Sucre",
+    "note": "La Paz ist nur Regierungssitz!",
+    "say": "Sucre",
+    "lvl": "EXTREM"
+   },
+   {
+    "cat": "cur",
+    "code": "ST",
+    "label": "São Tomé und Príncipe",
+    "name": "Dobra",
+    "note": "",
+    "say": "Dobra",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Vilnius!"
+   ],
+   [
+    "ans",
+    "[excited] US-Dollar!"
+   ],
+   [
+    "ans",
+    "[excited] Ägypten!"
+   ],
+   [
+    "ans",
+    "[excited] Manama!"
+   ],
+   [
+    "ans",
+    "[excited] Euro!"
+   ],
+   [
+    "ans",
+    "[excited] Nigeria!"
+   ],
+   [
+    "ans",
+    "[excited] Sucre!"
+   ],
+   [
+    "ans",
+    "[excited] Dobra!"
+   ]
+  ],
+  "yt": "8 Länder-Fragen: Die letzte ist fies ⏱️",
+  "pin": "Letzte Runde: Gewusst oder geraten? 🤔",
+  "desc": "8 Runden, kaum Zeit: Litauen → Vilnius · USA → US-Dollar – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "hauptstadt litauen",
+   "währung usa",
+   "ägypten flagge",
+   "hauptstadt bahrain",
+   "währung monaco",
+   "nigeria flagge"
+  ],
+  "nr": 13
+ },
+ {
+  "key": "b5_m2",
+  "kind": "blitz",
+  "body": "blitz",
+  "pl": "Währungen der Welt",
+  "theme": "mix",
+  "title": "Länder-<span style=\"color:#19E3D1\">Mix.</span>",
+  "hook": "Schaffst du alle 5? 🧠",
+  "cta": "Wie viele von 5? Schreib’s rein 👇",
+  "rounds": [
+   {
+    "cat": "cap",
+    "code": "MA",
+    "label": "Marokko",
+    "name": "Rabat",
+    "note": "Nicht Casablanca!",
+    "say": "Rabat",
+    "lvl": "MITTEL"
+   },
+   {
+    "cat": "cur",
+    "code": "GB",
+    "label": "Großbritannien",
+    "name": "Pfund Sterling",
+    "note": "",
+    "say": "Pfund Sterling",
+    "lvl": "LEICHT"
+   },
+   {
+    "cat": "flag",
+    "code": "BD",
+    "name": "Bangladesch",
+    "note": "Nicht Palau!",
+    "twin": "PW",
+    "say": "Bangladesch",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cap",
+    "code": "ML",
+    "label": "Mali",
+    "name": "Bamako",
+    "note": "",
+    "say": "Bamako",
+    "lvl": "SCHWER"
+   },
+   {
+    "cat": "cur",
+    "code": "PW",
+    "label": "Palau",
+    "name": "US-Dollar",
+    "note": "Keine eigene Währung!",
+    "say": "US-Dollar",
+    "lvl": "EXTREM"
+   }
+  ],
+  "think": [
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "lines": [
+   [
+    "ans",
+    "[excited] Rabat!"
+   ],
+   [
+    "ans",
+    "[excited] Pfund Sterling!"
+   ],
+   [
+    "ans",
+    "[excited] Bangladesch!"
+   ],
+   [
+    "ans",
+    "[excited] Bamako!"
+   ],
+   [
+    "ans",
+    "[excited] US-Dollar!"
+   ]
+  ],
+  "yt": "5 Länder-Fragen: Wo scheiterst du? 🧠",
+  "pin": "Mal ehrlich: Wer hat bei der letzten Runde gezögert? 😅",
+  "desc": "5 Runden, kaum Zeit: Marokko → Rabat · Großbritannien → Pfund Sterling – und es wird immer schwerer. Wie weit bist du gekommen?",
+  "tags": [
+   "länder quiz",
+   "flaggen quiz",
+   "hauptstadt quiz",
+   "währung quiz",
+   "hauptstadt marokko",
+   "währung großbritannien",
+   "bangladesch flagge",
+   "hauptstadt mali",
+   "währung palau"
+  ],
+  "nr": 14
+ }
+]
